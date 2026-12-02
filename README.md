@@ -13,14 +13,17 @@ Inspect a CSV or Excel worksheet, decide which changes make sense, and export th
 
 **Live Application:** [Try CleanIQ Studio](https://cleaniq-studio.streamlit.app)
 
-No installation required. Load the built-in sample dataset or upload your own CSV or Excel file to explore CleanIQ.
+No installation required. Load the built-in sample dataset or upload your own CSV or Excel file to explore CleanIQ. For the quickest hosted demo, start with the sample dataset.
+
 ## Project overview
 
 CleanIQ is a human-in-the-loop data preparation workspace for analysts. It combines deterministic Python transformations with optional AI-assisted prioritization, helping users review data quality issues before reporting or dashboard development.
 
-|Cleaning operations|Automated tests passed|Outlier methods|Application views|
-|-:|-:|-:|-:|
-|26|82|3|8|
+| Cleaning operations | Automated tests passed | Largest tested dataset | Local loading (100K rows) |
+|---:|---:|---:|---:|
+|26|82|100,000 records|~2.5 s|
+
+The workspace includes eight application views and three statistical outlier methods.
 
 ## Key features
 
@@ -43,15 +46,19 @@ CleanIQ is a human-in-the-loop data preparation workspace for analysts. It combi
 
 ## Contents
 
-[Setup](#run-on-windows) · [Sample](#try-the-sample) · [Architecture](#workflow-and-architecture) · [Quality methodology](#what-the-dashboard-measures) · [AI configuration](#optional-gemini-configuration) · [Testing](#testing-and-verification) · [Development](#ai-assisted-development) · [Deployment](#verify-and-deploy)
+[Setup](#run-on-windows) · [Sample](#try-the-sample) · [Architecture](#workflow-and-architecture) · [Quality methodology](#what-the-dashboard-measures) · [AI configuration](#optional-gemini-configuration) · [Testing](#testing-and-verification) · [Performance](#performance-and-validation) · [Development](#ai-assisted-development) · [Deployment](#verify-and-deploy)
 
 ## Application screenshots
 
-!\[CleanIQ dataset overview](docs/screenshots/overview.png)
+![CleanIQ welcome page](docs/screenshots/welcome.png)
 
-!\[CleanIQ AI recommendations](docs/screenshots/recommendations.png)
+![CleanIQ dataset overview](docs/screenshots/overview.png)
 
-!\[CleanIQ cleaning workspace](docs/screenshots/cleaning.png)
+![CleanIQ AI recommendations](docs/screenshots/recommendations.png)
+
+![CleanIQ cleaning workspace](docs/screenshots/cleaning.png)
+
+![CleanIQ results and comparison](docs/screenshots/comparison.png)
 
 [Watch the application walkthrough (WebM)](docs/motion/walkthrough.webm) · [Motion verification report](docs/motion/verification.md)
 
@@ -61,8 +68,8 @@ Download or clone the repository and open PowerShell in the folder containing ap
 
 ```powershell
 py -3.13 -m venv .venv
-.\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt
-.\\.venv\\Scripts\\python.exe -m streamlit run app.py
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
 On macOS/Linux, use `python3 -m venv .venv`, then `.venv/bin/python` for the install and launch commands. In an activated environment the launch command is `streamlit run app.py`.
@@ -71,20 +78,20 @@ On macOS/Linux, use `python3 -m venv .venv`, then `.venv/bin/python` for the ins
 
 Choose **Load sample dataset**. Check the duplicate count, open AI Recommendations and add the duplicate recommendation to the plan. Preview the affected rows in Data Cleaning. After confirming, compare the two datasets and download a cleaned workbook. Undo restores the last operation. Reset restores the imported baseline. Loading another dataset replaces session history.
 
-The fixed-seed sample has 980 distinct synthetic orders and 20 appended duplicates. Twenty cities are missing, 20 have padded lowercase labels, ten categories have a spelling variation, ten payment methods are “unknown”, ten quantities contain “pending”, and ten dates use a second format. Four studio monitor purchases are intentionally expensive. Regenerate with `python scripts/generate\_sample\_data.py`.
+The fixed-seed sample has 980 distinct synthetic orders and 20 appended duplicates. Twenty cities are missing, 20 have padded lowercase labels, ten categories have a spelling variation, ten payment methods are “unknown”, ten quantities contain “pending”, and ten dates use a second format. Four studio monitor purchases are intentionally expensive. Regenerate with `python scripts/generate_sample_data.py`.
 
 ## Workflow and architecture
 
 ```mermaid
 flowchart TD
-    U\["CSV, Excel or sample"] --> P\["Pandas profile"]
-    P --> R\["Evidence-based candidates"]
-    R --> G\["Optional Gemini review"]
-    G --> V\["Pydantic validation"]
-    V --> H\["User-reviewed plan"]
+    U["CSV, Excel or sample"] --> P["Pandas profile"]
+    P --> R["Evidence-based candidates"]
+    R --> G["Optional Gemini review"]
+    G --> V["Pydantic validation"]
+    V --> H["User-reviewed plan"]
     R --> H
-    H --> C\["Python transformations"]
-    C --> E\["Comparison and exports"]
+    H --> C["Python transformations"]
+    C --> E["Comparison and exports"]
 ```
 
 |File or directory|Responsibility|
@@ -123,7 +130,7 @@ Statistical outliers are separate diagnostics. The comparison tab shows each dim
 
 ### Retail regression walkthrough
 
-Upload **data/regression\_retail.csv**. This separate fixed-seed fixture contains 515 rows, 15 appended duplicates, 40 missing values, ten malformed email addresses, five negative quantities and five negative prices. The five extreme price records have IDs R0000 through R0004. Check their presence in the global IQR results before converting anything. The generator is scripts/generate\_regression\_retail.py.
+Upload **data/regression_retail.csv**. This separate fixed-seed fixture contains 515 rows, 15 appended duplicates, 40 missing values, ten malformed email addresses, five negative quantities and five negative prices. The five extreme price records have IDs R0000 through R0004. Check their presence in the global IQR results before converting anything. The generator is scripts/generate_regression_retail.py.
 
 * **Inference.** The default dominant-pattern threshold is 80%. Change it in Profile → Detection settings. Name hints, protected IDs, leading zeros and native storage also contribute. Field semantics are suggestions.
 * **Numeric conversion.** Plain format handles signed decimal-point numbers. US grouping and European decimal-comma formats require selection. English zero through twenty and leading currency symbols are opt-in. Missing-marker approval and the final preview give separate control over information loss. Conversion uses floating-point values; retain sensitive or high-precision identifiers as text.
@@ -133,7 +140,7 @@ Upload **data/regression\_retail.csv**. This separate fixed-seed fixture contain
 
 ## Optional Gemini configuration
 
-Create an API key in [Google AI Studio](https://aistudio.google.com/apikey). Copy .env.example to .env and set GEMINI\_API\_KEY and GEMINI\_MODEL to your key and an available text model that supports structured output. Check the [model catalog](https://ai.google.dev/gemini-api/docs/models) for account availability. Leave both blank to use local recommendations.
+Create an API key in [Google AI Studio](https://aistudio.google.com/apikey). Copy .env.example to .env and set GEMINI_API_KEY and GEMINI_MODEL to your key and an available text model that supports structured output. Check the [model catalog](https://ai.google.dev/gemini-api/docs/models) for account availability. Leave both blank to use local recommendations.
 
 Open AI Recommendations, inspect the exact payload, approve sharing, then generate. Column aliases, counts, types, local candidates and any optional context go to Google. Avoid personal information in the context. The model selects and prioritizes evidence-backed actions. Validation rejects unknown fields, fabricated counts, changed explanations and unsupported parameters. Python supplies the measured facts and risk explanations. Exports include a deterministic summary. You can also let Gemini order verified findings by importance after reviewing the exact aggregate facts. See [structured outputs](https://ai.google.dev/gemini-api/docs/structured-output).
 
@@ -148,7 +155,7 @@ Trim previews display visible markers for spaces, tabs, carriage returns and new
 The full regression suite passed on Windows: **82 passed in 8.06 seconds**, after the motion upgrade and upload-limit change.
 
 ```powershell
-.\\.venv\\Scripts\\python.exe -m pytest -v
+.\.venv\Scripts\python.exe -m pytest -v
 ```
 
 Coverage includes semantic inference, numeric parsing, cleaning operations, outlier methods, validation, scoring, session history, recommendation safety, SDK request handling and summary ordering. Live Gemini recommendations were manually verified on Windows in the final release; summary generation was verified in an earlier version.
@@ -158,6 +165,28 @@ Browser motion verification on Chromium/Linux measured the gauge and metric anim
 ### Example manual verification
 
 On a synthetic 515-row retail dataset, a reviewed plan removed 15 duplicate rows and trimmed 10 city values. The result contained 500 rows, with the quality score changing from 98.4764 to 99.3607. Missing values remained at 40 and global outlier flags increased from 99 to 102 as the statistical bounds were recalculated. The score is a heuristic, not an accuracy measure.
+
+## Performance and validation
+
+CleanIQ was manually evaluated on synthetic datasets containing up to **100,000 records**, including data quality detection, numerical validation, conversion safety and large-dataset handling.
+
+### Dataset loading benchmarks
+
+| Dataset size | Local (Windows) | Streamlit Community Cloud |
+|---:|---:|---:|
+| 10,000 records | 0.99 s | 5.4 s |
+| 50,000 records | 1.6 s | 29 s |
+| 100,000 records | 2.5 s | ~120 s |
+
+These are observed manual timings from dataset loading to initial dashboard readiness, including initial profiling. They are not complete cleaning or export workflow timings, repeated-run averages, or production throughput measurements.
+
+### Large-dataset validation
+
+The 100,000-record evaluation covered data quality detection, numerical validation, data conversion safety and dataset handling. The assessment was qualitative; it does not establish detection accuracy, precision or recall. The smaller retail regression fixture above remains a separate functional verification example with known outcomes.
+
+### Performance limitations
+
+Local loading remained responsive across the tested sizes, while cloud loading slowed substantially at 50,000 and 100,000 records. The exact cause has not been isolated. Local execution is recommended for larger datasets; the hosted demo is best explored using the built-in sample or smaller files. The 100 MB upload setting is a file-size limit, not a verified processing capacity.
 
 ## AI-assisted development
 
@@ -181,6 +210,8 @@ CSV exports prefix formula-like text with an apostrophe, including affected head
 
 ## Verify and deploy
 
+The public demo is deployed on [Streamlit Community Cloud](https://cleaniq-studio.streamlit.app). The following steps describe how to deploy your own instance.
+
 See [testing notes](docs/testing.md), [development log](docs/development-log.md) and [portfolio notes](docs/portfolio.md) for supporting documentation. The latest verified regression result is recorded above; older supporting documents may describe earlier releases.
 
 1. Create a GitHub repository and push the extracted project, including .streamlit/config.toml. Keep .env and .streamlit/secrets.toml private.
@@ -192,7 +223,8 @@ See [testing notes](docs/testing.md), [development log](docs/development-log.md)
 
 * Disk-backed processing for datasets larger than memory.
 * Broader semantic inference and configurable recommendation safeguards.
-* Production performance benchmarking and independent security review.
+* Profile and optimize cloud startup and large-dataset loading.
+* Broader performance benchmarking and independent security review.
 
 ## License
 
