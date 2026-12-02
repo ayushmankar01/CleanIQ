@@ -1,17 +1,19 @@
 # CleanIQ — AI Data Cleaning Assistant
 
-!\[Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-355070) !\[Streamlit](https://img.shields.io/badge/UI-Streamlit-8B5CF6)  \[!\[Live Demo](https://img.shields.io/badge/Live\_Demo-Launch\_CleanIQ-8B5CF6?style=for-the-badge\&logo=streamlit\&logoColor=white)](https://cleaniq-studio.streamlit.app)
+![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-355070)
+![Streamlit](https://img.shields.io/badge/UI-Streamlit-8B5CF6)
+![Gemini](https://img.shields.io/badge/AI-Google%20Gemini-4285F4)
+![Tests](https://img.shields.io/badge/Tests-82%20passed-238636)
+![License](https://img.shields.io/badge/License-MIT-555555)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Launch%20CleanIQ-8B5CF6)](https://cleaniq-studio.streamlit.app)
 
-**Messy Data. Smarter Cleaning.** Inspect a CSV or Excel worksheet, decide which changes make sense, and export the result with an audit trail. Analysts can review repeated sales orders, inconsistent labels and missing fields before those issues reach a dashboard.
+**Messy Data. Smarter Cleaning.**
 
-!\[Gemini](https://img.shields.io/badge/AI-Google%20Gemini-4285F4) !\[Tests](https://img.shields.io/badge/Tests-82%20passed-238636) !\[License](https://img.shields.io/badge/License-MIT-555555)
+Inspect a CSV or Excel worksheet, decide which changes make sense, and export the result with an audit trail. Analysts can review repeated sales orders, inconsistent labels and missing fields before those issues reach a dashboard.
 
-\*\*Live Application:\*\* \[Try CleanIQ Studio](https://cleaniq-studio.streamlit.app)
-
-
+**Live Application:** [Try CleanIQ Studio](https://cleaniq-studio.streamlit.app)
 
 No installation required. Load the built-in sample dataset or upload your own CSV or Excel file to explore CleanIQ.
-
 ## Project overview
 
 CleanIQ is a human-in-the-loop data preparation workspace for analysts. It combines deterministic Python transformations with optional AI-assisted prioritization, helping users review data quality issues before reporting or dashboard development.
