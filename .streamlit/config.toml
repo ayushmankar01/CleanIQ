@@ -1,0 +1,16 @@
+[server]
+maxUploadSize = 100
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#09090B"
+secondaryBackgroundColor = "#141416"
+textColor = "#FAFAFA"
+borderColor = "#27272A"
+baseRadius = "medium"
+[theme.sidebar]
+backgroundColor = "#0E0E10"
+secondaryBackgroundColor = "#1C1C1F"
+
+[client]
+toolbarMode = "viewer"

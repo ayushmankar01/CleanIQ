@@ -1,0 +1,1001 @@
+Order_ID,Customer_ID,Order_Date,Product,Category,Quantity,Unit_Price,Revenue,Payment_Method,City,Customer_Rating
+000000,1419,2025-01-01,Studio monitor set,Electronics,3,1200.0,3600.0,Cash,Nagpur,2
+000001,1494,2025-01-01,Studio monitor set,Electronics,4,1200.0,4800.0,Cash,Mumbai,4
+000002,1071,2025-01-01,Studio monitor set,Electronics,3,1200.0,3600.0,Cash,Mumbai,4
+000003,1409,2025-01-01,Studio monitor set,Electronics,4,1200.0,4800.0,UPI,Mumbai,4
+000004,1408,2025-01-01,Notebook,Stationery,3,4.5,13.5,Cash,Mumbai,1
+000005,1370,2025-01-01,Headphones,Electronics,4,85.0,340.0,UPI,Mumbai,4
+000006,1185,2025-01-01,Desk lamp,Electronics,4,45.0,180.0,Card,Mumbai,2
+000007,1234,2025-01-01,Headphones,Electronics,2,85.0,170.0,Card,Pune,4
+000008,1419,2025-01-01,Desk lamp,Electronics,2,45.0,90.0,Card,Mumbai,4
+000009,1076,2025-01-01,Desk lamp,Electronics,4,45.0,180.0,Card,Nagpur,4
+000010,1414,2025-01-01,Notebook,Stationery,2,4.5,9.0,UPI,Nagpur,5
+000011,1460,2025-01-01,Headphones,Electronics,3,85.0,255.0,Card,Pune,3
+000012,1340,2025-01-01,Headphones,Electronics,1,85.0,85.0,Cash,Nagpur,1
+000013,1170,2025-01-01,Headphones,Electronics,3,85.0,255.0,Card,Nagpur,4
+000014,1279,2025-01-01,Headphones,Electronics,3,85.0,255.0,UPI,Pune,4
+000015,1025,2025-01-01,Headphones,Electronics,4,85.0,340.0,Cash,Nagpur,1
+000016,1465,2025-01-01,Notebook,Stationery,3,4.5,13.5,UPI,Mumbai,1
+000017,1171,2025-01-01,Desk lamp,Electronics,2,45.0,90.0,Card,Mumbai,2
+000018,1028,2025-01-01,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,5
+000019,1397,2025-01-01,Notebook,Stationery,3,4.5,13.5,Card,Mumbai,3
+000020,1328,2025-01-01,Notebook,Stationery,5,4.5,22.5,Cash,,5
+000021,1311,2025-01-01,Notebook,Stationery,4,4.5,18.0,Card,,5
+000022,1027,2025-01-01,Desk lamp,Electronics,3,45.0,135.0,Cash,,3
+000023,1375,2025-01-01,Headphones,Electronics,5,85.0,425.0,UPI,,4
+000024,1318,2025-01-02,Headphones,Electronics,1,85.0,85.0,Cash,,2
+000025,1396,2025-01-02,Notebook,Stationery,5,4.5,22.5,Card,,1
+000026,1413,2025-01-02,Notebook,Stationery,5,4.5,22.5,UPI,,2
+000027,1105,2025-01-02,Headphones,Electronics,3,85.0,255.0,UPI,,3
+000028,1105,2025-01-02,Notebook,Stationery,4,4.5,18.0,Cash,,1
+000029,1461,2025-01-02,Notebook,Stationery,3,4.5,13.5,Card,,2
+000030,1265,2025-01-02,Notebook,Stationery,2,4.5,9.0,Card,,1
+000031,1218,2025-01-02,Desk lamp,Electronics,4,45.0,180.0,UPI,,4
+000032,1143,2025-01-02,Desk lamp,Electronics,2,45.0,90.0,Card,,5
+000033,1319,2025-01-02,Notebook,Stationery,2,4.5,9.0,Cash,,5
+000034,1376,2025-01-02,Headphones,Electronics,3,85.0,255.0,UPI,,2
+000035,1001,2025-01-02,Desk lamp,Electronics,5,45.0,225.0,Card,,3
+000036,1276,2025-01-02,Headphones,Electronics,2,85.0,170.0,Card,,5
+000037,1496,2025-01-02,Headphones,Electronics,3,85.0,255.0,Cash,,3
+000038,1140,2025-01-02,Desk lamp,Electronics,1,45.0,45.0,UPI,,2
+000039,1140,2025-01-02,Notebook,Stationery,1,4.5,4.5,Card,,2
+000040,1439,2025-01-02,Desk lamp,Electronics,1,45.0,45.0,Cash, pune ,4
+000041,1031,2025-01-02,Headphones,Electronics,1,85.0,85.0,UPI, pune ,3
+000042,1198,2025-01-02,Headphones,Electronics,5,85.0,425.0,Cash, pune ,5
+000043,1229,2025-01-02,Notebook,Stationery,5,4.5,22.5,Cash, pune ,5
+000044,1398,2025-01-02,Desk lamp,Electronics,5,45.0,225.0,Cash, pune ,1
+000045,1064,2025-01-02,Headphones,Electronics,1,85.0,85.0,Card, pune ,4
+000046,1217,2025-01-02,Notebook,Stationery,1,4.5,4.5,Cash, pune ,2
+000047,1076,2025-01-02,Headphones,Electronics,2,85.0,170.0,Cash, pune ,3
+000048,1393,2025-01-03,Headphones,Electronics,3,85.0,255.0,Cash, pune ,2
+000049,1316,2025-01-03,Headphones,Electronics,2,85.0,170.0,Card, pune ,2
+000050,1248,2025-01-03,Headphones,Electronics,3,85.0,255.0,Card, pune ,2
+000051,1196,2025-01-03,Desk lamp,Electronics,1,45.0,45.0,Card, pune ,1
+000052,1076,2025-01-03,Notebook,Stationery,4,4.5,18.0,UPI, pune ,4
+000053,1460,2025-01-03,Notebook,Stationery,2,4.5,9.0,Cash, pune ,1
+000054,1323,2025-01-03,Notebook,Stationery,1,4.5,4.5,Cash, pune ,2
+000055,1159,2025-01-03,Desk lamp,Electronics,4,45.0,180.0,Card, pune ,1
+000056,1206,2025-01-03,Notebook,Stationery,5,4.5,22.5,UPI, pune ,1
+000057,1363,2025-01-03,Desk lamp,Electronics,1,45.0,45.0,Card, pune ,2
+000058,1359,2025-01-03,Headphones,Electronics,3,85.0,255.0,Card, pune ,5
+000059,1230,2025-01-03,Headphones,Electronics,5,85.0,425.0,Card, pune ,5
+000060,1151,2025-01-03,Headphones,electrnics,4,85.0,340.0,Cash,Mumbai,2
+000061,1329,2025-01-03,Headphones,electrnics,5,85.0,425.0,Cash,Pune,3
+000062,1329,2025-01-03,Notebook,electrnics,3,4.5,13.5,Cash,Nagpur,5
+000063,1299,2025-01-03,Headphones,electrnics,2,85.0,170.0,Cash,Nagpur,2
+000064,1036,2025-01-03,Notebook,electrnics,4,4.5,18.0,Cash,Nagpur,5
+000065,1236,2025-01-03,Desk lamp,electrnics,1,45.0,45.0,Card,Mumbai,1
+000066,1306,2025-01-03,Headphones,electrnics,2,85.0,170.0,Card,Pune,2
+000067,1475,2025-01-03,Notebook,electrnics,4,4.5,18.0,Card,Pune,2
+000068,1262,2025-01-03,Desk lamp,electrnics,4,45.0,180.0,Card,Mumbai,1
+000069,1171,2025-01-03,Notebook,electrnics,1,4.5,4.5,Cash,Mumbai,5
+000070,1277,2025-01-03,Headphones,Electronics,3,85.0,255.0,unknown,Nagpur,5
+000071,1088,2025-01-03,Desk lamp,Electronics,2,45.0,90.0,unknown,Nagpur,2
+000072,1045,2025-01-04,Notebook,Stationery,3,4.5,13.5,unknown,Pune,5
+000073,1339,2025-01-04,Desk lamp,Electronics,5,45.0,225.0,unknown,Pune,4
+000074,1493,2025-01-04,Headphones,Electronics,1,85.0,85.0,unknown,Mumbai,5
+000075,1423,2025-01-04,Notebook,Stationery,5,4.5,22.5,unknown,Mumbai,5
+000076,1291,2025-01-04,Desk lamp,Electronics,3,45.0,135.0,unknown,Pune,3
+000077,1020,2025-01-04,Desk lamp,Electronics,4,45.0,180.0,unknown,Nagpur,1
+000078,1493,2025-01-04,Notebook,Stationery,3,4.5,13.5,unknown,Nagpur,5
+000079,1224,2025-01-04,Headphones,Electronics,2,85.0,170.0,unknown,Mumbai,4
+000080,1144,2025-01-04,Headphones,Electronics,pending,85.0,340.0,Card,Pune,5
+000081,1446,2025-01-04,Notebook,Stationery,pending,4.5,18.0,UPI,Nagpur,5
+000082,1373,2025-01-04,Desk lamp,Electronics,pending,45.0,45.0,Card,Pune,1
+000083,1374,2025-01-04,Headphones,Electronics,pending,85.0,340.0,UPI,Mumbai,3
+000084,1138,2025-01-04,Notebook,Stationery,pending,4.5,18.0,Card,Nagpur,1
+000085,1495,2025-01-04,Headphones,Electronics,pending,85.0,170.0,Card,Nagpur,1
+000086,1226,2025-01-04,Desk lamp,Electronics,pending,45.0,225.0,UPI,Pune,5
+000087,1265,2025-01-04,Desk lamp,Electronics,pending,45.0,180.0,Cash,Mumbai,5
+000088,1375,2025-01-04,Headphones,Electronics,pending,85.0,170.0,UPI,Pune,5
+000089,1329,2025-01-04,Headphones,Electronics,pending,85.0,85.0,Cash,Pune,5
+000090,1086,04/01/2025,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,4
+000091,1151,04/01/2025,Headphones,Electronics,2,85.0,170.0,UPI,Nagpur,3
+000092,1180,04/01/2025,Headphones,Electronics,4,85.0,340.0,Card,Nagpur,5
+000093,1473,04/01/2025,Notebook,Stationery,3,4.5,13.5,UPI,Mumbai,3
+000094,1357,04/01/2025,Headphones,Electronics,3,85.0,255.0,UPI,Pune,4
+000095,1183,04/01/2025,Desk lamp,Electronics,1,45.0,45.0,Cash,Pune,2
+000096,1367,05/01/2025,Desk lamp,Electronics,4,45.0,180.0,Cash,Pune,4
+000097,1369,05/01/2025,Headphones,Electronics,1,85.0,85.0,UPI,Pune,5
+000098,1197,05/01/2025,Notebook,Stationery,3,4.5,13.5,UPI,Pune,4
+000099,1201,05/01/2025,Desk lamp,Electronics,5,45.0,225.0,UPI,Nagpur,3
+000100,1447,2025-01-05,Headphones,Electronics,5,85.0,425.0,Card,Pune,1
+000101,1280,2025-01-05,Desk lamp,Electronics,5,45.0,225.0,UPI,Pune,1
+000102,1074,2025-01-05,Headphones,Electronics,5,85.0,425.0,UPI,Mumbai,4
+000103,1359,2025-01-05,Desk lamp,Electronics,3,45.0,135.0,Card,Pune,4
+000104,1294,2025-01-05,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,4
+000105,1254,2025-01-05,Headphones,Electronics,5,85.0,425.0,Cash,Pune,5
+000106,1362,2025-01-05,Headphones,Electronics,5,85.0,425.0,Cash,Pune,3
+000107,1453,2025-01-05,Notebook,Stationery,5,4.5,22.5,Cash,Mumbai,5
+000108,1165,2025-01-05,Notebook,Stationery,4,4.5,18.0,UPI,Nagpur,4
+000109,1209,2025-01-05,Headphones,Electronics,1,85.0,85.0,Cash,Mumbai,2
+000110,1094,2025-01-05,Desk lamp,Electronics,3,45.0,135.0,Cash,Mumbai,5
+000111,1323,2025-01-05,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,1
+000112,1201,2025-01-05,Notebook,Stationery,5,4.5,22.5,Cash,Pune,3
+000113,1171,2025-01-05,Notebook,Stationery,2,4.5,9.0,Card,Pune,5
+000114,1348,2025-01-05,Notebook,Stationery,2,4.5,9.0,Cash,Mumbai,4
+000115,1204,2025-01-05,Notebook,Stationery,1,4.5,4.5,Card,Pune,5
+000116,1232,2025-01-05,Desk lamp,Electronics,5,45.0,225.0,Cash,Nagpur,1
+000117,1220,2025-01-05,Desk lamp,Electronics,4,45.0,180.0,UPI,Mumbai,3
+000118,1129,2025-01-05,Desk lamp,Electronics,1,45.0,45.0,Card,Pune,4
+000119,1062,2025-01-05,Desk lamp,Electronics,3,45.0,135.0,UPI,Mumbai,4
+000120,1413,2025-01-06,Notebook,Stationery,3,4.5,13.5,UPI,Pune,5
+000121,1045,2025-01-06,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,3
+000122,1162,2025-01-06,Notebook,Stationery,5,4.5,22.5,Card,Nagpur,4
+000123,1333,2025-01-06,Notebook,Stationery,1,4.5,4.5,UPI,Pune,3
+000124,1065,2025-01-06,Headphones,Electronics,2,85.0,170.0,Cash,Mumbai,5
+000125,1327,2025-01-06,Notebook,Stationery,1,4.5,4.5,Card,Pune,1
+000126,1366,2025-01-06,Desk lamp,Electronics,2,45.0,90.0,Cash,Mumbai,2
+000127,1331,2025-01-06,Headphones,Electronics,5,85.0,425.0,Cash,Pune,1
+000128,1152,2025-01-06,Notebook,Stationery,5,4.5,22.5,UPI,Mumbai,4
+000129,1009,2025-01-06,Notebook,Stationery,1,4.5,4.5,UPI,Mumbai,2
+000130,1443,2025-01-06,Notebook,Stationery,4,4.5,18.0,Card,Pune,2
+000131,1163,2025-01-06,Notebook,Stationery,2,4.5,9.0,Card,Mumbai,5
+000132,1402,2025-01-06,Desk lamp,Electronics,1,45.0,45.0,UPI,Nagpur,2
+000133,1098,2025-01-06,Notebook,Stationery,2,4.5,9.0,Cash,Nagpur,1
+000134,1081,2025-01-06,Headphones,Electronics,1,85.0,85.0,Card,Pune,1
+000135,1389,2025-01-06,Desk lamp,Electronics,3,45.0,135.0,Cash,Mumbai,2
+000136,1469,2025-01-06,Notebook,Stationery,5,4.5,22.5,UPI,Nagpur,5
+000137,1430,2025-01-06,Desk lamp,Electronics,3,45.0,135.0,Cash,Mumbai,3
+000138,1375,2025-01-06,Notebook,Stationery,4,4.5,18.0,UPI,Pune,5
+000139,1123,2025-01-06,Notebook,Stationery,3,4.5,13.5,Card,Mumbai,2
+000140,1456,2025-01-06,Headphones,Electronics,1,85.0,85.0,Card,Pune,2
+000141,1333,2025-01-06,Desk lamp,Electronics,1,45.0,45.0,Cash,Pune,1
+000142,1086,2025-01-06,Desk lamp,Electronics,2,45.0,90.0,UPI,Mumbai,2
+000143,1064,2025-01-06,Notebook,Stationery,2,4.5,9.0,UPI,Mumbai,3
+000144,1435,2025-01-07,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,5
+000145,1137,2025-01-07,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,2
+000146,1382,2025-01-07,Desk lamp,Electronics,5,45.0,225.0,UPI,Nagpur,4
+000147,1069,2025-01-07,Desk lamp,Electronics,4,45.0,180.0,UPI,Mumbai,4
+000148,1140,2025-01-07,Headphones,Electronics,3,85.0,255.0,UPI,Nagpur,2
+000149,1141,2025-01-07,Desk lamp,Electronics,4,45.0,180.0,Card,Pune,5
+000150,1140,2025-01-07,Headphones,Electronics,3,85.0,255.0,Card,Pune,3
+000151,1337,2025-01-07,Desk lamp,Electronics,4,45.0,180.0,Card,Nagpur,1
+000152,1457,2025-01-07,Headphones,Electronics,4,85.0,340.0,Cash,Nagpur,5
+000153,1455,2025-01-07,Desk lamp,Electronics,4,45.0,180.0,UPI,Nagpur,5
+000154,1370,2025-01-07,Notebook,Stationery,4,4.5,18.0,Cash,Pune,1
+000155,1101,2025-01-07,Notebook,Stationery,1,4.5,4.5,Cash,Pune,5
+000156,1480,2025-01-07,Desk lamp,Electronics,4,45.0,180.0,UPI,Nagpur,5
+000157,1271,2025-01-07,Notebook,Stationery,2,4.5,9.0,UPI,Mumbai,5
+000158,1272,2025-01-07,Notebook,Stationery,4,4.5,18.0,UPI,Pune,2
+000159,1350,2025-01-07,Headphones,Electronics,3,85.0,255.0,UPI,Nagpur,4
+000160,1384,2025-01-07,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,3
+000161,1476,2025-01-07,Notebook,Stationery,2,4.5,9.0,UPI,Pune,4
+000162,1291,2025-01-07,Notebook,Stationery,5,4.5,22.5,UPI,Nagpur,4
+000163,1305,2025-01-07,Notebook,Stationery,5,4.5,22.5,Card,Nagpur,4
+000164,1372,2025-01-07,Notebook,Stationery,2,4.5,9.0,Cash,Mumbai,3
+000165,1127,2025-01-07,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,4
+000166,1153,2025-01-07,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,3
+000167,1312,2025-01-07,Desk lamp,Electronics,4,45.0,180.0,Card,Nagpur,1
+000168,1032,2025-01-08,Notebook,Stationery,4,4.5,18.0,Cash,Nagpur,1
+000169,1160,2025-01-08,Desk lamp,Electronics,5,45.0,225.0,UPI,Nagpur,5
+000170,1358,2025-01-08,Desk lamp,Electronics,2,45.0,90.0,Card,Nagpur,5
+000171,1488,2025-01-08,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,3
+000172,1259,2025-01-08,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,1
+000173,1199,2025-01-08,Headphones,Electronics,5,85.0,425.0,Cash,Mumbai,4
+000174,1220,2025-01-08,Headphones,Electronics,2,85.0,170.0,Card,Nagpur,1
+000175,1342,2025-01-08,Notebook,Stationery,3,4.5,13.5,Card,Mumbai,2
+000176,1272,2025-01-08,Headphones,Electronics,1,85.0,85.0,Card,Mumbai,2
+000177,1011,2025-01-08,Desk lamp,Electronics,5,45.0,225.0,Card,Pune,1
+000178,1269,2025-01-08,Headphones,Electronics,2,85.0,170.0,UPI,Nagpur,5
+000179,1200,2025-01-08,Notebook,Stationery,2,4.5,9.0,Cash,Mumbai,3
+000180,1350,2025-01-08,Headphones,Electronics,3,85.0,255.0,Card,Pune,2
+000181,1437,2025-01-08,Desk lamp,Electronics,3,45.0,135.0,Cash,Nagpur,3
+000182,1481,2025-01-08,Notebook,Stationery,5,4.5,22.5,Card,Pune,1
+000183,1305,2025-01-08,Headphones,Electronics,3,85.0,255.0,Card,Pune,3
+000184,1181,2025-01-08,Notebook,Stationery,3,4.5,13.5,Card,Pune,3
+000185,1221,2025-01-08,Notebook,Stationery,1,4.5,4.5,Cash,Mumbai,2
+000186,1088,2025-01-08,Desk lamp,Electronics,1,45.0,45.0,Cash,Pune,5
+000187,1467,2025-01-08,Notebook,Stationery,2,4.5,9.0,Cash,Nagpur,2
+000188,1423,2025-01-08,Desk lamp,Electronics,5,45.0,225.0,Card,Mumbai,1
+000189,1426,2025-01-08,Desk lamp,Electronics,5,45.0,225.0,Cash,Pune,3
+000190,1164,2025-01-08,Headphones,Electronics,4,85.0,340.0,Card,Pune,5
+000191,1161,2025-01-08,Notebook,Stationery,4,4.5,18.0,Card,Mumbai,2
+000192,1428,2025-01-09,Notebook,Stationery,2,4.5,9.0,Cash,Pune,1
+000193,1272,2025-01-09,Notebook,Stationery,1,4.5,4.5,UPI,Nagpur,5
+000194,1352,2025-01-09,Headphones,Electronics,1,85.0,85.0,Cash,Pune,3
+000195,1244,2025-01-09,Desk lamp,Electronics,2,45.0,90.0,UPI,Mumbai,1
+000196,1221,2025-01-09,Notebook,Stationery,2,4.5,9.0,Card,Pune,4
+000197,1316,2025-01-09,Desk lamp,Electronics,1,45.0,45.0,Card,Pune,2
+000198,1406,2025-01-09,Notebook,Stationery,2,4.5,9.0,Card,Pune,5
+000199,1167,2025-01-09,Headphones,Electronics,1,85.0,85.0,Card,Pune,2
+000200,1404,2025-01-09,Notebook,Stationery,4,4.5,18.0,Card,Nagpur,3
+000201,1122,2025-01-09,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,3
+000202,1201,2025-01-09,Notebook,Stationery,4,4.5,18.0,Card,Nagpur,2
+000203,1456,2025-01-09,Headphones,Electronics,3,85.0,255.0,Card,Pune,3
+000204,1477,2025-01-09,Notebook,Stationery,3,4.5,13.5,Cash,Nagpur,1
+000205,1461,2025-01-09,Desk lamp,Electronics,2,45.0,90.0,Card,Mumbai,4
+000206,1158,2025-01-09,Headphones,Electronics,1,85.0,85.0,Card,Pune,4
+000207,1421,2025-01-09,Headphones,Electronics,3,85.0,255.0,Cash,Pune,5
+000208,1468,2025-01-09,Desk lamp,Electronics,3,45.0,135.0,Cash,Mumbai,2
+000209,1489,2025-01-09,Headphones,Electronics,1,85.0,85.0,UPI,Mumbai,2
+000210,1010,2025-01-09,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,3
+000211,1372,2025-01-09,Headphones,Electronics,2,85.0,170.0,UPI,Nagpur,4
+000212,1498,2025-01-09,Headphones,Electronics,1,85.0,85.0,UPI,Nagpur,5
+000213,1382,2025-01-09,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,1
+000214,1116,2025-01-09,Headphones,Electronics,3,85.0,255.0,UPI,Nagpur,2
+000215,1381,2025-01-09,Desk lamp,Electronics,4,45.0,180.0,Cash,Nagpur,2
+000216,1052,2025-01-10,Desk lamp,Electronics,4,45.0,180.0,Cash,Nagpur,2
+000217,1240,2025-01-10,Desk lamp,Electronics,5,45.0,225.0,Cash,Pune,3
+000218,1313,2025-01-10,Notebook,Stationery,5,4.5,22.5,Cash,Nagpur,5
+000219,1228,2025-01-10,Headphones,Electronics,4,85.0,340.0,Cash,Mumbai,1
+000220,1349,2025-01-10,Desk lamp,Electronics,5,45.0,225.0,UPI,Nagpur,5
+000221,1120,2025-01-10,Notebook,Stationery,3,4.5,13.5,Cash,Nagpur,4
+000222,1303,2025-01-10,Headphones,Electronics,5,85.0,425.0,UPI,Pune,4
+000223,1322,2025-01-10,Desk lamp,Electronics,4,45.0,180.0,UPI,Mumbai,4
+000224,1316,2025-01-10,Headphones,Electronics,4,85.0,340.0,UPI,Pune,1
+000225,1144,2025-01-10,Desk lamp,Electronics,5,45.0,225.0,Card,Pune,4
+000226,1152,2025-01-10,Headphones,Electronics,3,85.0,255.0,Cash,Mumbai,2
+000227,1128,2025-01-10,Notebook,Stationery,4,4.5,18.0,UPI,Nagpur,3
+000228,1230,2025-01-10,Notebook,Stationery,2,4.5,9.0,Cash,Nagpur,4
+000229,1292,2025-01-10,Desk lamp,Electronics,5,45.0,225.0,Card,Mumbai,4
+000230,1181,2025-01-10,Notebook,Stationery,4,4.5,18.0,Card,Pune,2
+000231,1204,2025-01-10,Headphones,Electronics,4,85.0,340.0,Cash,Mumbai,2
+000232,1143,2025-01-10,Desk lamp,Electronics,3,45.0,135.0,Card,Nagpur,3
+000233,1109,2025-01-10,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,1
+000234,1328,2025-01-10,Notebook,Stationery,1,4.5,4.5,Cash,Pune,4
+000235,1408,2025-01-10,Headphones,Electronics,1,85.0,85.0,Card,Pune,1
+000236,1145,2025-01-10,Notebook,Stationery,3,4.5,13.5,Card,Nagpur,3
+000237,1430,2025-01-10,Notebook,Stationery,4,4.5,18.0,UPI,Pune,4
+000238,1285,2025-01-10,Desk lamp,Electronics,5,45.0,225.0,UPI,Pune,1
+000239,1083,2025-01-10,Notebook,Stationery,3,4.5,13.5,UPI,Pune,5
+000240,1182,2025-01-11,Desk lamp,Electronics,4,45.0,180.0,UPI,Mumbai,2
+000241,1003,2025-01-11,Notebook,Stationery,3,4.5,13.5,UPI,Mumbai,1
+000242,1019,2025-01-11,Desk lamp,Electronics,5,45.0,225.0,Cash,Mumbai,4
+000243,1168,2025-01-11,Notebook,Stationery,4,4.5,18.0,UPI,Pune,3
+000244,1227,2025-01-11,Notebook,Stationery,3,4.5,13.5,Card,Nagpur,4
+000245,1398,2025-01-11,Desk lamp,Electronics,5,45.0,225.0,Cash,Nagpur,4
+000246,1067,2025-01-11,Headphones,Electronics,1,85.0,85.0,Cash,Mumbai,3
+000247,1419,2025-01-11,Notebook,Stationery,5,4.5,22.5,Card,Pune,5
+000248,1117,2025-01-11,Headphones,Electronics,1,85.0,85.0,UPI,Mumbai,2
+000249,1069,2025-01-11,Desk lamp,Electronics,2,45.0,90.0,Cash,Nagpur,3
+000250,1349,2025-01-11,Desk lamp,Electronics,5,45.0,225.0,UPI,Mumbai,1
+000251,1387,2025-01-11,Notebook,Stationery,4,4.5,18.0,Cash,Pune,4
+000252,1302,2025-01-11,Desk lamp,Electronics,5,45.0,225.0,Cash,Mumbai,2
+000253,1057,2025-01-11,Desk lamp,Electronics,4,45.0,180.0,UPI,Mumbai,4
+000254,1057,2025-01-11,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,5
+000255,1195,2025-01-11,Desk lamp,Electronics,2,45.0,90.0,UPI,Mumbai,5
+000256,1225,2025-01-11,Headphones,Electronics,1,85.0,85.0,UPI,Pune,5
+000257,1499,2025-01-11,Desk lamp,Electronics,1,45.0,45.0,Cash,Nagpur,1
+000258,1143,2025-01-11,Desk lamp,Electronics,2,45.0,90.0,Cash,Mumbai,1
+000259,1096,2025-01-11,Notebook,Stationery,1,4.5,4.5,UPI,Mumbai,5
+000260,1472,2025-01-11,Headphones,Electronics,3,85.0,255.0,Cash,Mumbai,2
+000261,1076,2025-01-11,Desk lamp,Electronics,4,45.0,180.0,Cash,Mumbai,1
+000262,1013,2025-01-11,Desk lamp,Electronics,5,45.0,225.0,Cash,Pune,2
+000263,1211,2025-01-11,Headphones,Electronics,3,85.0,255.0,UPI,Nagpur,5
+000264,1200,2025-01-12,Headphones,Electronics,5,85.0,425.0,UPI,Pune,2
+000265,1309,2025-01-12,Notebook,Stationery,5,4.5,22.5,Cash,Mumbai,1
+000266,1438,2025-01-12,Notebook,Stationery,5,4.5,22.5,Cash,Pune,4
+000267,1466,2025-01-12,Notebook,Stationery,3,4.5,13.5,Cash,Pune,1
+000268,1144,2025-01-12,Notebook,Stationery,2,4.5,9.0,Card,Pune,2
+000269,1490,2025-01-12,Notebook,Stationery,5,4.5,22.5,UPI,Nagpur,1
+000270,1316,2025-01-12,Desk lamp,Electronics,2,45.0,90.0,Cash,Mumbai,4
+000271,1034,2025-01-12,Desk lamp,Electronics,3,45.0,135.0,UPI,Mumbai,3
+000272,1469,2025-01-12,Desk lamp,Electronics,1,45.0,45.0,Card,Nagpur,5
+000273,1068,2025-01-12,Headphones,Electronics,4,85.0,340.0,Cash,Pune,2
+000274,1294,2025-01-12,Notebook,Stationery,4,4.5,18.0,Card,Mumbai,2
+000275,1395,2025-01-12,Notebook,Stationery,1,4.5,4.5,UPI,Mumbai,1
+000276,1124,2025-01-12,Notebook,Stationery,2,4.5,9.0,UPI,Mumbai,2
+000277,1135,2025-01-12,Headphones,Electronics,3,85.0,255.0,Card,Pune,3
+000278,1238,2025-01-12,Desk lamp,Electronics,3,45.0,135.0,Cash,Nagpur,1
+000279,1442,2025-01-12,Desk lamp,Electronics,5,45.0,225.0,Card,Pune,3
+000280,1111,2025-01-12,Desk lamp,Electronics,2,45.0,90.0,Cash,Nagpur,5
+000281,1331,2025-01-12,Notebook,Stationery,5,4.5,22.5,UPI,Nagpur,4
+000282,1226,2025-01-12,Headphones,Electronics,3,85.0,255.0,Cash,Mumbai,4
+000283,1055,2025-01-12,Notebook,Stationery,5,4.5,22.5,Cash,Pune,5
+000284,1355,2025-01-12,Notebook,Stationery,2,4.5,9.0,Card,Pune,4
+000285,1416,2025-01-12,Headphones,Electronics,1,85.0,85.0,Cash,Nagpur,4
+000286,1287,2025-01-12,Desk lamp,Electronics,1,45.0,45.0,Card,Nagpur,5
+000287,1088,2025-01-12,Notebook,Stationery,2,4.5,9.0,Card,Nagpur,1
+000288,1077,2025-01-13,Notebook,Stationery,5,4.5,22.5,Cash,Pune,5
+000289,1211,2025-01-13,Notebook,Stationery,1,4.5,4.5,Cash,Mumbai,2
+000290,1253,2025-01-13,Headphones,Electronics,2,85.0,170.0,Cash,Pune,4
+000291,1276,2025-01-13,Desk lamp,Electronics,1,45.0,45.0,UPI,Nagpur,5
+000292,1121,2025-01-13,Headphones,Electronics,5,85.0,425.0,Cash,Mumbai,3
+000293,1250,2025-01-13,Desk lamp,Electronics,4,45.0,180.0,UPI,Nagpur,1
+000294,1147,2025-01-13,Notebook,Stationery,4,4.5,18.0,Card,Nagpur,2
+000295,1343,2025-01-13,Notebook,Stationery,4,4.5,18.0,Card,Nagpur,3
+000296,1398,2025-01-13,Headphones,Electronics,4,85.0,340.0,Card,Mumbai,5
+000297,1326,2025-01-13,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,5
+000298,1000,2025-01-13,Desk lamp,Electronics,1,45.0,45.0,Cash,Mumbai,3
+000299,1496,2025-01-13,Desk lamp,Electronics,5,45.0,225.0,UPI,Pune,5
+000300,1011,2025-01-13,Notebook,Stationery,4,4.5,18.0,UPI,Pune,3
+000301,1499,2025-01-13,Headphones,Electronics,4,85.0,340.0,UPI,Mumbai,3
+000302,1015,2025-01-13,Desk lamp,Electronics,2,45.0,90.0,Cash,Nagpur,5
+000303,1258,2025-01-13,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,4
+000304,1052,2025-01-13,Notebook,Stationery,2,4.5,9.0,Cash,Nagpur,3
+000305,1047,2025-01-13,Desk lamp,Electronics,1,45.0,45.0,Cash,Pune,3
+000306,1341,2025-01-13,Desk lamp,Electronics,5,45.0,225.0,Cash,Mumbai,4
+000307,1363,2025-01-13,Notebook,Stationery,2,4.5,9.0,UPI,Mumbai,4
+000308,1059,2025-01-13,Desk lamp,Electronics,1,45.0,45.0,UPI,Mumbai,3
+000309,1488,2025-01-13,Desk lamp,Electronics,4,45.0,180.0,Card,Pune,1
+000310,1160,2025-01-13,Notebook,Stationery,2,4.5,9.0,Card,Pune,1
+000311,1159,2025-01-13,Headphones,Electronics,5,85.0,425.0,Cash,Nagpur,1
+000312,1148,2025-01-14,Desk lamp,Electronics,3,45.0,135.0,UPI,Mumbai,3
+000313,1230,2025-01-14,Desk lamp,Electronics,1,45.0,45.0,Card,Pune,4
+000314,1088,2025-01-14,Desk lamp,Electronics,5,45.0,225.0,UPI,Pune,5
+000315,1212,2025-01-14,Notebook,Stationery,3,4.5,13.5,UPI,Pune,2
+000316,1104,2025-01-14,Headphones,Electronics,2,85.0,170.0,UPI,Nagpur,4
+000317,1025,2025-01-14,Headphones,Electronics,4,85.0,340.0,UPI,Pune,4
+000318,1184,2025-01-14,Headphones,Electronics,3,85.0,255.0,Card,Nagpur,1
+000319,1336,2025-01-14,Headphones,Electronics,1,85.0,85.0,Card,Pune,2
+000320,1381,2025-01-14,Desk lamp,Electronics,4,45.0,180.0,Card,Mumbai,2
+000321,1176,2025-01-14,Desk lamp,Electronics,3,45.0,135.0,Card,Pune,5
+000322,1161,2025-01-14,Notebook,Stationery,4,4.5,18.0,Cash,Nagpur,5
+000323,1393,2025-01-14,Headphones,Electronics,5,85.0,425.0,Cash,Pune,5
+000324,1340,2025-01-14,Headphones,Electronics,4,85.0,340.0,Card,Mumbai,3
+000325,1416,2025-01-14,Desk lamp,Electronics,4,45.0,180.0,Card,Pune,3
+000326,1453,2025-01-14,Desk lamp,Electronics,2,45.0,90.0,Cash,Pune,2
+000327,1410,2025-01-14,Desk lamp,Electronics,2,45.0,90.0,Cash,Pune,4
+000328,1468,2025-01-14,Desk lamp,Electronics,3,45.0,135.0,UPI,Nagpur,1
+000329,1208,2025-01-14,Notebook,Stationery,5,4.5,22.5,Cash,Mumbai,2
+000330,1197,2025-01-14,Notebook,Stationery,3,4.5,13.5,UPI,Mumbai,1
+000331,1160,2025-01-14,Notebook,Stationery,2,4.5,9.0,Card,Mumbai,3
+000332,1117,2025-01-14,Desk lamp,Electronics,4,45.0,180.0,Card,Nagpur,2
+000333,1374,2025-01-14,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,1
+000334,1357,2025-01-14,Notebook,Stationery,5,4.5,22.5,UPI,Mumbai,2
+000335,1400,2025-01-14,Headphones,Electronics,2,85.0,170.0,Cash,Pune,5
+000336,1083,2025-01-15,Headphones,Electronics,4,85.0,340.0,UPI,Pune,3
+000337,1245,2025-01-15,Desk lamp,Electronics,3,45.0,135.0,UPI,Pune,5
+000338,1110,2025-01-15,Desk lamp,Electronics,3,45.0,135.0,Cash,Mumbai,5
+000339,1446,2025-01-15,Headphones,Electronics,2,85.0,170.0,Cash,Pune,5
+000340,1133,2025-01-15,Notebook,Stationery,1,4.5,4.5,UPI,Pune,2
+000341,1071,2025-01-15,Desk lamp,Electronics,2,45.0,90.0,Cash,Pune,5
+000342,1284,2025-01-15,Notebook,Stationery,3,4.5,13.5,Cash,Pune,5
+000343,1439,2025-01-15,Notebook,Stationery,5,4.5,22.5,UPI,Nagpur,5
+000344,1457,2025-01-15,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,2
+000345,1048,2025-01-15,Desk lamp,Electronics,1,45.0,45.0,Card,Nagpur,2
+000346,1162,2025-01-15,Headphones,Electronics,4,85.0,340.0,UPI,Mumbai,3
+000347,1076,2025-01-15,Headphones,Electronics,1,85.0,85.0,UPI,Nagpur,5
+000348,1153,2025-01-15,Desk lamp,Electronics,4,45.0,180.0,UPI,Pune,5
+000349,1266,2025-01-15,Desk lamp,Electronics,2,45.0,90.0,UPI,Mumbai,3
+000350,1140,2025-01-15,Notebook,Stationery,3,4.5,13.5,Card,Nagpur,1
+000351,1033,2025-01-15,Desk lamp,Electronics,4,45.0,180.0,Card,Mumbai,3
+000352,1255,2025-01-15,Desk lamp,Electronics,3,45.0,135.0,UPI,Nagpur,4
+000353,1026,2025-01-15,Notebook,Stationery,5,4.5,22.5,UPI,Pune,3
+000354,1113,2025-01-15,Headphones,Electronics,3,85.0,255.0,UPI,Pune,2
+000355,1000,2025-01-15,Headphones,Electronics,5,85.0,425.0,Cash,Nagpur,2
+000356,1043,2025-01-15,Desk lamp,Electronics,4,45.0,180.0,UPI,Pune,1
+000357,1218,2025-01-15,Headphones,Electronics,2,85.0,170.0,Cash,Nagpur,2
+000358,1425,2025-01-15,Desk lamp,Electronics,4,45.0,180.0,Card,Nagpur,4
+000359,1387,2025-01-15,Headphones,Electronics,3,85.0,255.0,Cash,Nagpur,2
+000360,1049,2025-01-16,Headphones,Electronics,3,85.0,255.0,Card,Mumbai,5
+000361,1017,2025-01-16,Headphones,Electronics,1,85.0,85.0,UPI,Nagpur,1
+000362,1169,2025-01-16,Desk lamp,Electronics,1,45.0,45.0,Card,Pune,3
+000363,1326,2025-01-16,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,3
+000364,1373,2025-01-16,Desk lamp,Electronics,1,45.0,45.0,UPI,Pune,5
+000365,1411,2025-01-16,Notebook,Stationery,5,4.5,22.5,UPI,Nagpur,5
+000366,1171,2025-01-16,Notebook,Stationery,5,4.5,22.5,UPI,Nagpur,3
+000367,1084,2025-01-16,Desk lamp,Electronics,4,45.0,180.0,UPI,Nagpur,4
+000368,1013,2025-01-16,Desk lamp,Electronics,4,45.0,180.0,UPI,Nagpur,4
+000369,1073,2025-01-16,Headphones,Electronics,3,85.0,255.0,Cash,Pune,3
+000370,1032,2025-01-16,Notebook,Stationery,1,4.5,4.5,Card,Pune,1
+000371,1430,2025-01-16,Notebook,Stationery,2,4.5,9.0,Card,Nagpur,3
+000372,1134,2025-01-16,Notebook,Stationery,3,4.5,13.5,Cash,Mumbai,2
+000373,1411,2025-01-16,Notebook,Stationery,5,4.5,22.5,UPI,Pune,3
+000374,1276,2025-01-16,Headphones,Electronics,2,85.0,170.0,Card,Nagpur,4
+000375,1269,2025-01-16,Desk lamp,Electronics,3,45.0,135.0,Cash,Nagpur,2
+000376,1227,2025-01-16,Headphones,Electronics,2,85.0,170.0,Card,Mumbai,2
+000377,1409,2025-01-16,Headphones,Electronics,1,85.0,85.0,Card,Nagpur,5
+000378,1021,2025-01-16,Notebook,Stationery,1,4.5,4.5,UPI,Pune,2
+000379,1046,2025-01-16,Desk lamp,Electronics,2,45.0,90.0,UPI,Pune,1
+000380,1211,2025-01-16,Desk lamp,Electronics,1,45.0,45.0,UPI,Pune,4
+000381,1197,2025-01-16,Headphones,Electronics,1,85.0,85.0,UPI,Mumbai,4
+000382,1272,2025-01-16,Headphones,Electronics,2,85.0,170.0,Cash,Pune,5
+000383,1368,2025-01-16,Desk lamp,Electronics,2,45.0,90.0,Card,Pune,4
+000384,1293,2025-01-17,Desk lamp,Electronics,3,45.0,135.0,Card,Nagpur,5
+000385,1128,2025-01-17,Desk lamp,Electronics,1,45.0,45.0,Cash,Nagpur,3
+000386,1163,2025-01-17,Desk lamp,Electronics,2,45.0,90.0,UPI,Nagpur,2
+000387,1376,2025-01-17,Headphones,Electronics,3,85.0,255.0,UPI,Nagpur,5
+000388,1100,2025-01-17,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,2
+000389,1252,2025-01-17,Desk lamp,Electronics,4,45.0,180.0,Cash,Mumbai,2
+000390,1269,2025-01-17,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,5
+000391,1375,2025-01-17,Desk lamp,Electronics,2,45.0,90.0,Cash,Nagpur,5
+000392,1357,2025-01-17,Notebook,Stationery,3,4.5,13.5,UPI,Mumbai,2
+000393,1232,2025-01-17,Notebook,Stationery,3,4.5,13.5,Cash,Pune,4
+000394,1154,2025-01-17,Headphones,Electronics,5,85.0,425.0,UPI,Nagpur,5
+000395,1183,2025-01-17,Headphones,Electronics,5,85.0,425.0,UPI,Pune,4
+000396,1205,2025-01-17,Desk lamp,Electronics,5,45.0,225.0,Card,Nagpur,1
+000397,1109,2025-01-17,Desk lamp,Electronics,4,45.0,180.0,UPI,Mumbai,4
+000398,1312,2025-01-17,Desk lamp,Electronics,3,45.0,135.0,Cash,Nagpur,1
+000399,1104,2025-01-17,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,5
+000400,1324,2025-01-17,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,1
+000401,1375,2025-01-17,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,5
+000402,1480,2025-01-17,Desk lamp,Electronics,2,45.0,90.0,UPI,Mumbai,1
+000403,1059,2025-01-17,Headphones,Electronics,5,85.0,425.0,Card,Pune,3
+000404,1379,2025-01-17,Notebook,Stationery,2,4.5,9.0,Card,Nagpur,2
+000405,1042,2025-01-17,Notebook,Stationery,2,4.5,9.0,Cash,Mumbai,5
+000406,1168,2025-01-17,Notebook,Stationery,3,4.5,13.5,Card,Nagpur,2
+000407,1088,2025-01-17,Desk lamp,Electronics,2,45.0,90.0,UPI,Mumbai,4
+000408,1081,2025-01-18,Headphones,Electronics,5,85.0,425.0,UPI,Pune,1
+000409,1087,2025-01-18,Desk lamp,Electronics,5,45.0,225.0,Cash,Nagpur,3
+000410,1021,2025-01-18,Desk lamp,Electronics,2,45.0,90.0,UPI,Pune,5
+000411,1411,2025-01-18,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,5
+000412,1030,2025-01-18,Desk lamp,Electronics,5,45.0,225.0,UPI,Nagpur,2
+000413,1199,2025-01-18,Desk lamp,Electronics,4,45.0,180.0,Cash,Nagpur,2
+000414,1349,2025-01-18,Desk lamp,Electronics,2,45.0,90.0,Cash,Nagpur,3
+000415,1495,2025-01-18,Headphones,Electronics,3,85.0,255.0,Card,Mumbai,3
+000416,1426,2025-01-18,Headphones,Electronics,4,85.0,340.0,UPI,Nagpur,3
+000417,1068,2025-01-18,Desk lamp,Electronics,4,45.0,180.0,Cash,Pune,1
+000418,1493,2025-01-18,Desk lamp,Electronics,1,45.0,45.0,UPI,Nagpur,4
+000419,1326,2025-01-18,Notebook,Stationery,2,4.5,9.0,Card,Mumbai,2
+000420,1089,2025-01-18,Headphones,Electronics,5,85.0,425.0,Cash,Pune,2
+000421,1224,2025-01-18,Headphones,Electronics,2,85.0,170.0,Cash,Mumbai,5
+000422,1458,2025-01-18,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,4
+000423,1196,2025-01-18,Notebook,Stationery,2,4.5,9.0,Cash,Pune,2
+000424,1091,2025-01-18,Notebook,Stationery,1,4.5,4.5,UPI,Mumbai,5
+000425,1437,2025-01-18,Desk lamp,Electronics,1,45.0,45.0,Cash,Mumbai,2
+000426,1476,2025-01-18,Headphones,Electronics,2,85.0,170.0,Card,Pune,3
+000427,1487,2025-01-18,Headphones,Electronics,5,85.0,425.0,UPI,Pune,2
+000428,1477,2025-01-18,Desk lamp,Electronics,1,45.0,45.0,Card,Nagpur,1
+000429,1436,2025-01-18,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,3
+000430,1227,2025-01-18,Desk lamp,Electronics,1,45.0,45.0,Cash,Mumbai,3
+000431,1096,2025-01-18,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,5
+000432,1308,2025-01-19,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,2
+000433,1110,2025-01-19,Desk lamp,Electronics,4,45.0,180.0,Card,Mumbai,5
+000434,1236,2025-01-19,Notebook,Stationery,3,4.5,13.5,Cash,Mumbai,4
+000435,1328,2025-01-19,Desk lamp,Electronics,4,45.0,180.0,Card,Nagpur,1
+000436,1473,2025-01-19,Notebook,Stationery,4,4.5,18.0,Card,Nagpur,4
+000437,1144,2025-01-19,Headphones,Electronics,3,85.0,255.0,Card,Pune,3
+000438,1125,2025-01-19,Desk lamp,Electronics,5,45.0,225.0,Cash,Nagpur,2
+000439,1367,2025-01-19,Notebook,Stationery,3,4.5,13.5,Card,Nagpur,3
+000440,1003,2025-01-19,Headphones,Electronics,5,85.0,425.0,Cash,Pune,2
+000441,1283,2025-01-19,Desk lamp,Electronics,5,45.0,225.0,Cash,Nagpur,4
+000442,1372,2025-01-19,Desk lamp,Electronics,3,45.0,135.0,Cash,Mumbai,3
+000443,1275,2025-01-19,Notebook,Stationery,4,4.5,18.0,Cash,Nagpur,3
+000444,1191,2025-01-19,Notebook,Stationery,2,4.5,9.0,Cash,Mumbai,2
+000445,1414,2025-01-19,Notebook,Stationery,5,4.5,22.5,UPI,Nagpur,2
+000446,1185,2025-01-19,Desk lamp,Electronics,4,45.0,180.0,Cash,Pune,3
+000447,1355,2025-01-19,Headphones,Electronics,5,85.0,425.0,Cash,Pune,3
+000448,1232,2025-01-19,Notebook,Stationery,2,4.5,9.0,UPI,Nagpur,2
+000449,1013,2025-01-19,Desk lamp,Electronics,4,45.0,180.0,Cash,Mumbai,3
+000450,1265,2025-01-19,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,2
+000451,1024,2025-01-19,Headphones,Electronics,1,85.0,85.0,Card,Pune,3
+000452,1465,2025-01-19,Notebook,Stationery,1,4.5,4.5,Cash,Pune,1
+000453,1300,2025-01-19,Desk lamp,Electronics,3,45.0,135.0,UPI,Nagpur,3
+000454,1186,2025-01-19,Notebook,Stationery,2,4.5,9.0,Card,Pune,4
+000455,1243,2025-01-19,Notebook,Stationery,1,4.5,4.5,Cash,Mumbai,5
+000456,1309,2025-01-20,Desk lamp,Electronics,3,45.0,135.0,Card,Pune,4
+000457,1130,2025-01-20,Notebook,Stationery,4,4.5,18.0,Cash,Pune,4
+000458,1144,2025-01-20,Headphones,Electronics,2,85.0,170.0,UPI,Pune,1
+000459,1209,2025-01-20,Desk lamp,Electronics,5,45.0,225.0,Cash,Nagpur,2
+000460,1129,2025-01-20,Headphones,Electronics,4,85.0,340.0,Cash,Nagpur,4
+000461,1378,2025-01-20,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,5
+000462,1051,2025-01-20,Headphones,Electronics,5,85.0,425.0,UPI,Mumbai,3
+000463,1413,2025-01-20,Notebook,Stationery,3,4.5,13.5,Cash,Mumbai,5
+000464,1174,2025-01-20,Desk lamp,Electronics,1,45.0,45.0,Card,Mumbai,2
+000465,1280,2025-01-20,Headphones,Electronics,1,85.0,85.0,Card,Nagpur,1
+000466,1078,2025-01-20,Desk lamp,Electronics,5,45.0,225.0,Card,Pune,1
+000467,1192,2025-01-20,Notebook,Stationery,5,4.5,22.5,Card,Pune,3
+000468,1377,2025-01-20,Desk lamp,Electronics,4,45.0,180.0,Card,Mumbai,4
+000469,1135,2025-01-20,Headphones,Electronics,1,85.0,85.0,Card,Mumbai,2
+000470,1066,2025-01-20,Headphones,Electronics,2,85.0,170.0,UPI,Pune,4
+000471,1260,2025-01-20,Headphones,Electronics,1,85.0,85.0,Cash,Nagpur,4
+000472,1081,2025-01-20,Notebook,Stationery,1,4.5,4.5,UPI,Pune,2
+000473,1157,2025-01-20,Notebook,Stationery,2,4.5,9.0,UPI,Pune,2
+000474,1225,2025-01-20,Notebook,Stationery,3,4.5,13.5,Card,Mumbai,4
+000475,1282,2025-01-20,Headphones,Electronics,1,85.0,85.0,Card,Mumbai,4
+000476,1319,2025-01-20,Headphones,Electronics,5,85.0,425.0,Card,Pune,1
+000477,1338,2025-01-20,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,2
+000478,1422,2025-01-20,Notebook,Stationery,2,4.5,9.0,UPI,Pune,3
+000479,1033,2025-01-20,Desk lamp,Electronics,3,45.0,135.0,UPI,Mumbai,3
+000480,1181,2025-01-21,Desk lamp,Electronics,4,45.0,180.0,Card,Mumbai,1
+000481,1000,2025-01-21,Headphones,Electronics,2,85.0,170.0,Cash,Pune,5
+000482,1004,2025-01-21,Desk lamp,Electronics,1,45.0,45.0,Card,Mumbai,2
+000483,1106,2025-01-21,Headphones,Electronics,1,85.0,85.0,Card,Nagpur,2
+000484,1299,2025-01-21,Notebook,Stationery,5,4.5,22.5,Card,Pune,1
+000485,1447,2025-01-21,Desk lamp,Electronics,1,45.0,45.0,Cash,Nagpur,5
+000486,1386,2025-01-21,Notebook,Stationery,4,4.5,18.0,Card,Pune,2
+000487,1323,2025-01-21,Notebook,Stationery,2,4.5,9.0,Cash,Pune,5
+000488,1389,2025-01-21,Headphones,Electronics,4,85.0,340.0,Cash,Pune,3
+000489,1085,2025-01-21,Notebook,Stationery,1,4.5,4.5,UPI,Pune,5
+000490,1419,2025-01-21,Headphones,Electronics,5,85.0,425.0,UPI,Pune,1
+000491,1445,2025-01-21,Headphones,Electronics,4,85.0,340.0,Cash,Mumbai,1
+000492,1047,2025-01-21,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,5
+000493,1234,2025-01-21,Notebook,Stationery,2,4.5,9.0,Card,Nagpur,5
+000494,1415,2025-01-21,Desk lamp,Electronics,5,45.0,225.0,UPI,Mumbai,3
+000495,1238,2025-01-21,Notebook,Stationery,2,4.5,9.0,Card,Mumbai,1
+000496,1420,2025-01-21,Desk lamp,Electronics,3,45.0,135.0,UPI,Mumbai,5
+000497,1467,2025-01-21,Notebook,Stationery,2,4.5,9.0,Card,Pune,2
+000498,1237,2025-01-21,Headphones,Electronics,2,85.0,170.0,Cash,Nagpur,5
+000499,1029,2025-01-21,Notebook,Stationery,3,4.5,13.5,Cash,Pune,5
+000500,1170,2025-01-21,Desk lamp,Electronics,1,45.0,45.0,Cash,Nagpur,5
+000501,1107,2025-01-21,Notebook,Stationery,1,4.5,4.5,UPI,Nagpur,4
+000502,1237,2025-01-21,Headphones,Electronics,2,85.0,170.0,Card,Nagpur,4
+000503,1292,2025-01-21,Headphones,Electronics,1,85.0,85.0,UPI,Mumbai,3
+000504,1231,2025-01-22,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,1
+000505,1097,2025-01-22,Notebook,Stationery,5,4.5,22.5,Cash,Nagpur,2
+000506,1150,2025-01-22,Notebook,Stationery,1,4.5,4.5,UPI,Pune,4
+000507,1339,2025-01-22,Desk lamp,Electronics,1,45.0,45.0,Card,Mumbai,5
+000508,1013,2025-01-22,Desk lamp,Electronics,1,45.0,45.0,Card,Nagpur,3
+000509,1107,2025-01-22,Desk lamp,Electronics,3,45.0,135.0,Card,Nagpur,4
+000510,1446,2025-01-22,Headphones,Electronics,2,85.0,170.0,Card,Nagpur,1
+000511,1049,2025-01-22,Headphones,Electronics,3,85.0,255.0,UPI,Pune,3
+000512,1207,2025-01-22,Headphones,Electronics,1,85.0,85.0,Card,Nagpur,3
+000513,1103,2025-01-22,Headphones,Electronics,2,85.0,170.0,Card,Pune,5
+000514,1052,2025-01-22,Headphones,Electronics,3,85.0,255.0,Cash,Mumbai,2
+000515,1211,2025-01-22,Desk lamp,Electronics,3,45.0,135.0,Cash,Nagpur,2
+000516,1260,2025-01-22,Headphones,Electronics,3,85.0,255.0,Cash,Mumbai,2
+000517,1088,2025-01-22,Desk lamp,Electronics,4,45.0,180.0,UPI,Nagpur,1
+000518,1038,2025-01-22,Notebook,Stationery,3,4.5,13.5,Cash,Mumbai,3
+000519,1067,2025-01-22,Notebook,Stationery,5,4.5,22.5,Card,Pune,4
+000520,1325,2025-01-22,Notebook,Stationery,3,4.5,13.5,Card,Pune,5
+000521,1430,2025-01-22,Desk lamp,Electronics,2,45.0,90.0,Cash,Mumbai,5
+000522,1090,2025-01-22,Desk lamp,Electronics,2,45.0,90.0,Cash,Nagpur,1
+000523,1160,2025-01-22,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,2
+000524,1171,2025-01-22,Desk lamp,Electronics,3,45.0,135.0,Card,Nagpur,2
+000525,1180,2025-01-22,Desk lamp,Electronics,2,45.0,90.0,Cash,Mumbai,2
+000526,1122,2025-01-22,Headphones,Electronics,5,85.0,425.0,Card,Pune,5
+000527,1027,2025-01-22,Desk lamp,Electronics,3,45.0,135.0,UPI,Pune,1
+000528,1262,2025-01-23,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,1
+000529,1178,2025-01-23,Headphones,Electronics,4,85.0,340.0,Cash,Nagpur,5
+000530,1171,2025-01-23,Notebook,Stationery,2,4.5,9.0,UPI,Nagpur,5
+000531,1132,2025-01-23,Desk lamp,Electronics,2,45.0,90.0,Cash,Pune,2
+000532,1464,2025-01-23,Desk lamp,Electronics,4,45.0,180.0,Cash,Mumbai,2
+000533,1305,2025-01-23,Desk lamp,Electronics,2,45.0,90.0,Cash,Nagpur,3
+000534,1209,2025-01-23,Notebook,Stationery,2,4.5,9.0,UPI,Mumbai,3
+000535,1102,2025-01-23,Desk lamp,Electronics,5,45.0,225.0,UPI,Pune,5
+000536,1400,2025-01-23,Notebook,Stationery,3,4.5,13.5,Card,Mumbai,3
+000537,1444,2025-01-23,Desk lamp,Electronics,1,45.0,45.0,Card,Pune,1
+000538,1016,2025-01-23,Notebook,Stationery,3,4.5,13.5,Card,Pune,3
+000539,1464,2025-01-23,Desk lamp,Electronics,3,45.0,135.0,Cash,Mumbai,3
+000540,1349,2025-01-23,Headphones,Electronics,5,85.0,425.0,Cash,Pune,3
+000541,1049,2025-01-23,Desk lamp,Electronics,4,45.0,180.0,UPI,Mumbai,3
+000542,1376,2025-01-23,Desk lamp,Electronics,1,45.0,45.0,Cash,Mumbai,5
+000543,1053,2025-01-23,Desk lamp,Electronics,1,45.0,45.0,UPI,Mumbai,5
+000544,1025,2025-01-23,Headphones,Electronics,4,85.0,340.0,Card,Mumbai,2
+000545,1057,2025-01-23,Desk lamp,Electronics,1,45.0,45.0,UPI,Pune,2
+000546,1229,2025-01-23,Notebook,Stationery,2,4.5,9.0,Card,Nagpur,4
+000547,1309,2025-01-23,Notebook,Stationery,1,4.5,4.5,Cash,Nagpur,3
+000548,1203,2025-01-23,Notebook,Stationery,1,4.5,4.5,Card,Nagpur,3
+000549,1060,2025-01-23,Headphones,Electronics,5,85.0,425.0,Cash,Nagpur,1
+000550,1099,2025-01-23,Headphones,Electronics,1,85.0,85.0,UPI,Mumbai,2
+000551,1426,2025-01-23,Notebook,Stationery,1,4.5,4.5,Card,Nagpur,4
+000552,1481,2025-01-24,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,5
+000553,1377,2025-01-24,Desk lamp,Electronics,1,45.0,45.0,Cash,Pune,4
+000554,1051,2025-01-24,Headphones,Electronics,5,85.0,425.0,Cash,Nagpur,2
+000555,1409,2025-01-24,Notebook,Stationery,1,4.5,4.5,Card,Pune,1
+000556,1345,2025-01-24,Headphones,Electronics,1,85.0,85.0,UPI,Nagpur,1
+000557,1263,2025-01-24,Headphones,Electronics,1,85.0,85.0,Card,Mumbai,2
+000558,1071,2025-01-24,Headphones,Electronics,4,85.0,340.0,UPI,Nagpur,3
+000559,1498,2025-01-24,Headphones,Electronics,4,85.0,340.0,Card,Mumbai,5
+000560,1221,2025-01-24,Notebook,Stationery,3,4.5,13.5,UPI,Mumbai,5
+000561,1022,2025-01-24,Desk lamp,Electronics,2,45.0,90.0,Card,Pune,1
+000562,1104,2025-01-24,Notebook,Stationery,1,4.5,4.5,UPI,Nagpur,4
+000563,1200,2025-01-24,Desk lamp,Electronics,3,45.0,135.0,UPI,Pune,2
+000564,1031,2025-01-24,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,1
+000565,1161,2025-01-24,Desk lamp,Electronics,3,45.0,135.0,Cash,Mumbai,3
+000566,1234,2025-01-24,Desk lamp,Electronics,4,45.0,180.0,Cash,Mumbai,1
+000567,1474,2025-01-24,Desk lamp,Electronics,5,45.0,225.0,Cash,Pune,2
+000568,1043,2025-01-24,Notebook,Stationery,3,4.5,13.5,UPI,Mumbai,3
+000569,1288,2025-01-24,Notebook,Stationery,1,4.5,4.5,Card,Mumbai,2
+000570,1457,2025-01-24,Headphones,Electronics,2,85.0,170.0,Cash,Pune,3
+000571,1403,2025-01-24,Notebook,Stationery,5,4.5,22.5,Card,Pune,3
+000572,1462,2025-01-24,Desk lamp,Electronics,3,45.0,135.0,UPI,Nagpur,4
+000573,1085,2025-01-24,Desk lamp,Electronics,4,45.0,180.0,UPI,Pune,1
+000574,1400,2025-01-24,Desk lamp,Electronics,3,45.0,135.0,UPI,Pune,1
+000575,1489,2025-01-24,Notebook,Stationery,1,4.5,4.5,Cash,Mumbai,3
+000576,1163,2025-01-25,Headphones,Electronics,5,85.0,425.0,UPI,Pune,2
+000577,1249,2025-01-25,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,4
+000578,1265,2025-01-25,Headphones,Electronics,5,85.0,425.0,Cash,Pune,1
+000579,1246,2025-01-25,Desk lamp,Electronics,5,45.0,225.0,Cash,Mumbai,3
+000580,1144,2025-01-25,Desk lamp,Electronics,2,45.0,90.0,Cash,Nagpur,5
+000581,1485,2025-01-25,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,1
+000582,1478,2025-01-25,Desk lamp,Electronics,2,45.0,90.0,Cash,Nagpur,2
+000583,1190,2025-01-25,Desk lamp,Electronics,5,45.0,225.0,UPI,Nagpur,5
+000584,1402,2025-01-25,Notebook,Stationery,3,4.5,13.5,UPI,Pune,3
+000585,1198,2025-01-25,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,1
+000586,1397,2025-01-25,Headphones,Electronics,5,85.0,425.0,UPI,Pune,2
+000587,1292,2025-01-25,Desk lamp,Electronics,4,45.0,180.0,UPI,Mumbai,4
+000588,1235,2025-01-25,Headphones,Electronics,5,85.0,425.0,UPI,Pune,5
+000589,1064,2025-01-25,Headphones,Electronics,5,85.0,425.0,UPI,Nagpur,2
+000590,1327,2025-01-25,Headphones,Electronics,1,85.0,85.0,Card,Pune,3
+000591,1160,2025-01-25,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,4
+000592,1108,2025-01-25,Desk lamp,Electronics,4,45.0,180.0,UPI,Pune,1
+000593,1096,2025-01-25,Headphones,Electronics,5,85.0,425.0,Cash,Nagpur,2
+000594,1490,2025-01-25,Desk lamp,Electronics,1,45.0,45.0,UPI,Nagpur,4
+000595,1051,2025-01-25,Headphones,Electronics,2,85.0,170.0,UPI,Nagpur,1
+000596,1399,2025-01-25,Notebook,Stationery,3,4.5,13.5,UPI,Mumbai,4
+000597,1433,2025-01-25,Headphones,Electronics,4,85.0,340.0,UPI,Pune,3
+000598,1015,2025-01-25,Notebook,Stationery,1,4.5,4.5,Card,Nagpur,5
+000599,1294,2025-01-25,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,1
+000600,1288,2025-01-26,Notebook,Stationery,2,4.5,9.0,Cash,Nagpur,5
+000601,1179,2025-01-26,Headphones,Electronics,2,85.0,170.0,Card,Nagpur,2
+000602,1333,2025-01-26,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,1
+000603,1204,2025-01-26,Desk lamp,Electronics,3,45.0,135.0,Cash,Nagpur,4
+000604,1219,2025-01-26,Headphones,Electronics,4,85.0,340.0,UPI,Nagpur,3
+000605,1215,2025-01-26,Notebook,Stationery,2,4.5,9.0,Card,Mumbai,5
+000606,1400,2025-01-26,Desk lamp,Electronics,5,45.0,225.0,Card,Pune,1
+000607,1316,2025-01-26,Notebook,Stationery,1,4.5,4.5,Cash,Pune,1
+000608,1189,2025-01-26,Headphones,Electronics,5,85.0,425.0,UPI,Mumbai,3
+000609,1463,2025-01-26,Headphones,Electronics,1,85.0,85.0,Card,Mumbai,5
+000610,1401,2025-01-26,Headphones,Electronics,4,85.0,340.0,Card,Pune,3
+000611,1466,2025-01-26,Notebook,Stationery,2,4.5,9.0,Card,Pune,4
+000612,1365,2025-01-26,Headphones,Electronics,2,85.0,170.0,Cash,Nagpur,5
+000613,1195,2025-01-26,Notebook,Stationery,1,4.5,4.5,Cash,Nagpur,5
+000614,1386,2025-01-26,Headphones,Electronics,4,85.0,340.0,Card,Pune,3
+000615,1164,2025-01-26,Notebook,Stationery,1,4.5,4.5,Card,Mumbai,4
+000616,1135,2025-01-26,Desk lamp,Electronics,4,45.0,180.0,Cash,Pune,3
+000617,1225,2025-01-26,Desk lamp,Electronics,4,45.0,180.0,Card,Nagpur,4
+000618,1484,2025-01-26,Desk lamp,Electronics,5,45.0,225.0,UPI,Nagpur,3
+000619,1283,2025-01-26,Desk lamp,Electronics,4,45.0,180.0,Card,Nagpur,3
+000620,1191,2025-01-26,Notebook,Stationery,2,4.5,9.0,UPI,Mumbai,3
+000621,1230,2025-01-26,Notebook,Stationery,4,4.5,18.0,UPI,Mumbai,4
+000622,1145,2025-01-26,Desk lamp,Electronics,5,45.0,225.0,Card,Nagpur,4
+000623,1329,2025-01-26,Notebook,Stationery,2,4.5,9.0,Cash,Mumbai,5
+000624,1175,2025-01-27,Notebook,Stationery,1,4.5,4.5,Cash,Mumbai,4
+000625,1277,2025-01-27,Desk lamp,Electronics,5,45.0,225.0,UPI,Nagpur,1
+000626,1184,2025-01-27,Notebook,Stationery,1,4.5,4.5,Card,Mumbai,3
+000627,1160,2025-01-27,Notebook,Stationery,3,4.5,13.5,UPI,Nagpur,2
+000628,1485,2025-01-27,Notebook,Stationery,2,4.5,9.0,Cash,Mumbai,1
+000629,1172,2025-01-27,Notebook,Stationery,1,4.5,4.5,UPI,Nagpur,1
+000630,1035,2025-01-27,Headphones,Electronics,4,85.0,340.0,Cash,Pune,3
+000631,1189,2025-01-27,Desk lamp,Electronics,1,45.0,45.0,Cash,Pune,5
+000632,1266,2025-01-27,Notebook,Stationery,4,4.5,18.0,Cash,Pune,3
+000633,1047,2025-01-27,Notebook,Stationery,4,4.5,18.0,UPI,Mumbai,3
+000634,1152,2025-01-27,Desk lamp,Electronics,1,45.0,45.0,Cash,Nagpur,1
+000635,1083,2025-01-27,Headphones,Electronics,1,85.0,85.0,Cash,Pune,4
+000636,1250,2025-01-27,Desk lamp,Electronics,4,45.0,180.0,Card,Pune,1
+000637,1361,2025-01-27,Desk lamp,Electronics,3,45.0,135.0,Cash,Nagpur,5
+000638,1484,2025-01-27,Headphones,Electronics,1,85.0,85.0,Cash,Nagpur,5
+000639,1194,2025-01-27,Headphones,Electronics,5,85.0,425.0,UPI,Mumbai,5
+000640,1431,2025-01-27,Headphones,Electronics,2,85.0,170.0,Cash,Mumbai,2
+000641,1107,2025-01-27,Headphones,Electronics,1,85.0,85.0,Cash,Mumbai,1
+000642,1390,2025-01-27,Headphones,Electronics,5,85.0,425.0,UPI,Pune,2
+000643,1281,2025-01-27,Notebook,Stationery,1,4.5,4.5,UPI,Pune,4
+000644,1379,2025-01-27,Headphones,Electronics,3,85.0,255.0,Cash,Nagpur,2
+000645,1377,2025-01-27,Desk lamp,Electronics,5,45.0,225.0,UPI,Mumbai,5
+000646,1266,2025-01-27,Notebook,Stationery,3,4.5,13.5,Card,Nagpur,1
+000647,1128,2025-01-27,Notebook,Stationery,3,4.5,13.5,Cash,Nagpur,1
+000648,1263,2025-01-28,Headphones,Electronics,2,85.0,170.0,Card,Pune,2
+000649,1413,2025-01-28,Headphones,Electronics,1,85.0,85.0,Cash,Pune,4
+000650,1485,2025-01-28,Notebook,Stationery,3,4.5,13.5,UPI,Nagpur,4
+000651,1463,2025-01-28,Notebook,Stationery,5,4.5,22.5,UPI,Pune,2
+000652,1090,2025-01-28,Desk lamp,Electronics,1,45.0,45.0,Cash,Mumbai,4
+000653,1298,2025-01-28,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,4
+000654,1052,2025-01-28,Notebook,Stationery,3,4.5,13.5,UPI,Nagpur,3
+000655,1334,2025-01-28,Notebook,Stationery,3,4.5,13.5,UPI,Nagpur,3
+000656,1496,2025-01-28,Headphones,Electronics,1,85.0,85.0,Card,Pune,1
+000657,1026,2025-01-28,Notebook,Stationery,4,4.5,18.0,Card,Pune,2
+000658,1328,2025-01-28,Desk lamp,Electronics,1,45.0,45.0,UPI,Pune,3
+000659,1472,2025-01-28,Desk lamp,Electronics,2,45.0,90.0,Card,Pune,1
+000660,1423,2025-01-28,Desk lamp,Electronics,4,45.0,180.0,Card,Pune,3
+000661,1196,2025-01-28,Headphones,Electronics,1,85.0,85.0,Card,Nagpur,1
+000662,1051,2025-01-28,Desk lamp,Electronics,3,45.0,135.0,UPI,Pune,4
+000663,1461,2025-01-28,Desk lamp,Electronics,3,45.0,135.0,Card,Nagpur,1
+000664,1460,2025-01-28,Notebook,Stationery,1,4.5,4.5,Cash,Mumbai,1
+000665,1289,2025-01-28,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,4
+000666,1489,2025-01-28,Notebook,Stationery,2,4.5,9.0,UPI,Pune,2
+000667,1002,2025-01-28,Headphones,Electronics,4,85.0,340.0,Cash,Pune,2
+000668,1308,2025-01-28,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,2
+000669,1019,2025-01-28,Desk lamp,Electronics,5,45.0,225.0,Cash,Pune,2
+000670,1467,2025-01-28,Headphones,Electronics,1,85.0,85.0,Card,Nagpur,4
+000671,1340,2025-01-28,Notebook,Stationery,1,4.5,4.5,Cash,Pune,4
+000672,1456,2025-01-29,Notebook,Stationery,1,4.5,4.5,Card,Pune,2
+000673,1281,2025-01-29,Desk lamp,Electronics,3,45.0,135.0,UPI,Nagpur,4
+000674,1041,2025-01-29,Notebook,Stationery,1,4.5,4.5,Cash,Mumbai,4
+000675,1013,2025-01-29,Headphones,Electronics,2,85.0,170.0,Card,Pune,3
+000676,1167,2025-01-29,Notebook,Stationery,5,4.5,22.5,UPI,Nagpur,3
+000677,1371,2025-01-29,Desk lamp,Electronics,5,45.0,225.0,Card,Pune,5
+000678,1075,2025-01-29,Notebook,Stationery,5,4.5,22.5,Card,Nagpur,3
+000679,1426,2025-01-29,Headphones,Electronics,2,85.0,170.0,UPI,Nagpur,2
+000680,1119,2025-01-29,Headphones,Electronics,4,85.0,340.0,Cash,Nagpur,3
+000681,1248,2025-01-29,Desk lamp,Electronics,4,45.0,180.0,UPI,Nagpur,5
+000682,1101,2025-01-29,Headphones,Electronics,1,85.0,85.0,UPI,Pune,4
+000683,1232,2025-01-29,Headphones,Electronics,3,85.0,255.0,Card,Nagpur,1
+000684,1226,2025-01-29,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,3
+000685,1002,2025-01-29,Headphones,Electronics,2,85.0,170.0,Cash,Mumbai,4
+000686,1283,2025-01-29,Notebook,Stationery,4,4.5,18.0,Cash,Pune,2
+000687,1393,2025-01-29,Notebook,Stationery,4,4.5,18.0,UPI,Mumbai,5
+000688,1468,2025-01-29,Notebook,Stationery,3,4.5,13.5,Cash,Nagpur,5
+000689,1165,2025-01-29,Headphones,Electronics,4,85.0,340.0,Cash,Mumbai,5
+000690,1440,2025-01-29,Headphones,Electronics,4,85.0,340.0,Card,Pune,1
+000691,1439,2025-01-29,Headphones,Electronics,3,85.0,255.0,Card,Pune,3
+000692,1494,2025-01-29,Headphones,Electronics,2,85.0,170.0,UPI,Nagpur,3
+000693,1186,2025-01-29,Headphones,Electronics,4,85.0,340.0,Cash,Mumbai,4
+000694,1425,2025-01-29,Desk lamp,Electronics,4,45.0,180.0,Cash,Mumbai,5
+000695,1282,2025-01-29,Desk lamp,Electronics,5,45.0,225.0,Card,Mumbai,2
+000696,1029,2025-01-30,Headphones,Electronics,1,85.0,85.0,Card,Pune,3
+000697,1135,2025-01-30,Notebook,Stationery,3,4.5,13.5,Card,Mumbai,4
+000698,1336,2025-01-30,Desk lamp,Electronics,5,45.0,225.0,UPI,Mumbai,4
+000699,1080,2025-01-30,Desk lamp,Electronics,3,45.0,135.0,Card,Nagpur,4
+000700,1217,2025-01-30,Notebook,Stationery,5,4.5,22.5,Cash,Mumbai,2
+000701,1387,2025-01-30,Notebook,Stationery,1,4.5,4.5,Cash,Nagpur,5
+000702,1074,2025-01-30,Desk lamp,Electronics,1,45.0,45.0,Cash,Nagpur,1
+000703,1248,2025-01-30,Desk lamp,Electronics,4,45.0,180.0,Card,Pune,3
+000704,1107,2025-01-30,Desk lamp,Electronics,2,45.0,90.0,Cash,Mumbai,4
+000705,1268,2025-01-30,Notebook,Stationery,3,4.5,13.5,Card,Mumbai,1
+000706,1120,2025-01-30,Desk lamp,Electronics,3,45.0,135.0,Card,Pune,3
+000707,1482,2025-01-30,Notebook,Stationery,3,4.5,13.5,Card,Pune,3
+000708,1038,2025-01-30,Notebook,Stationery,5,4.5,22.5,Cash,Nagpur,4
+000709,1481,2025-01-30,Notebook,Stationery,1,4.5,4.5,Cash,Mumbai,1
+000710,1395,2025-01-30,Headphones,Electronics,4,85.0,340.0,UPI,Pune,2
+000711,1427,2025-01-30,Notebook,Stationery,5,4.5,22.5,UPI,Pune,2
+000712,1425,2025-01-30,Headphones,Electronics,4,85.0,340.0,Card,Pune,4
+000713,1093,2025-01-30,Headphones,Electronics,2,85.0,170.0,Card,Pune,2
+000714,1465,2025-01-30,Headphones,Electronics,1,85.0,85.0,Cash,Pune,3
+000715,1297,2025-01-30,Headphones,Electronics,4,85.0,340.0,Card,Nagpur,4
+000716,1481,2025-01-30,Notebook,Stationery,3,4.5,13.5,Card,Nagpur,4
+000717,1439,2025-01-30,Notebook,Stationery,1,4.5,4.5,Cash,Mumbai,1
+000718,1289,2025-01-30,Desk lamp,Electronics,2,45.0,90.0,Card,Mumbai,5
+000719,1187,2025-01-30,Notebook,Stationery,5,4.5,22.5,Card,Nagpur,1
+000720,1058,2025-01-31,Desk lamp,Electronics,2,45.0,90.0,Card,Nagpur,1
+000721,1050,2025-01-31,Headphones,Electronics,1,85.0,85.0,Card,Pune,1
+000722,1194,2025-01-31,Headphones,Electronics,4,85.0,340.0,Cash,Nagpur,2
+000723,1405,2025-01-31,Desk lamp,Electronics,1,45.0,45.0,Cash,Pune,5
+000724,1252,2025-01-31,Headphones,Electronics,5,85.0,425.0,Card,Pune,2
+000725,1240,2025-01-31,Desk lamp,Electronics,5,45.0,225.0,Card,Mumbai,4
+000726,1122,2025-01-31,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,3
+000727,1282,2025-01-31,Desk lamp,Electronics,5,45.0,225.0,UPI,Pune,1
+000728,1319,2025-01-31,Notebook,Stationery,2,4.5,9.0,Card,Pune,3
+000729,1491,2025-01-31,Notebook,Stationery,2,4.5,9.0,UPI,Pune,1
+000730,1364,2025-01-31,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,3
+000731,1303,2025-01-31,Notebook,Stationery,3,4.5,13.5,UPI,Nagpur,3
+000732,1455,2025-01-31,Headphones,Electronics,5,85.0,425.0,Card,Pune,3
+000733,1212,2025-01-31,Headphones,Electronics,4,85.0,340.0,UPI,Pune,2
+000734,1467,2025-01-31,Desk lamp,Electronics,4,45.0,180.0,Card,Pune,4
+000735,1184,2025-01-31,Headphones,Electronics,5,85.0,425.0,Card,Pune,3
+000736,1063,2025-01-31,Headphones,Electronics,4,85.0,340.0,Card,Pune,2
+000737,1208,2025-01-31,Notebook,Stationery,2,4.5,9.0,Cash,Mumbai,3
+000738,1064,2025-01-31,Headphones,Electronics,3,85.0,255.0,Card,Mumbai,1
+000739,1059,2025-01-31,Headphones,Electronics,3,85.0,255.0,Cash,Mumbai,5
+000740,1440,2025-01-31,Headphones,Electronics,1,85.0,85.0,Cash,Nagpur,4
+000741,1397,2025-01-31,Headphones,Electronics,4,85.0,340.0,UPI,Mumbai,2
+000742,1110,2025-01-31,Notebook,Stationery,4,4.5,18.0,UPI,Pune,4
+000743,1418,2025-01-31,Desk lamp,Electronics,4,45.0,180.0,Card,Mumbai,4
+000744,1034,2025-02-01,Headphones,Electronics,3,85.0,255.0,Cash,Pune,4
+000745,1142,2025-02-01,Notebook,Stationery,4,4.5,18.0,UPI,Nagpur,1
+000746,1353,2025-02-01,Notebook,Stationery,5,4.5,22.5,UPI,Pune,5
+000747,1151,2025-02-01,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,5
+000748,1365,2025-02-01,Desk lamp,Electronics,3,45.0,135.0,Cash,Nagpur,5
+000749,1437,2025-02-01,Desk lamp,Electronics,1,45.0,45.0,UPI,Mumbai,5
+000750,1033,2025-02-01,Headphones,Electronics,4,85.0,340.0,Card,Pune,5
+000751,1011,2025-02-01,Desk lamp,Electronics,5,45.0,225.0,Card,Nagpur,4
+000752,1470,2025-02-01,Desk lamp,Electronics,4,45.0,180.0,UPI,Pune,1
+000753,1260,2025-02-01,Headphones,Electronics,5,85.0,425.0,UPI,Nagpur,3
+000754,1253,2025-02-01,Notebook,Stationery,5,4.5,22.5,Card,Nagpur,2
+000755,1231,2025-02-01,Notebook,Stationery,4,4.5,18.0,Card,Mumbai,2
+000756,1216,2025-02-01,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,5
+000757,1345,2025-02-01,Notebook,Stationery,1,4.5,4.5,Card,Mumbai,5
+000758,1289,2025-02-01,Desk lamp,Electronics,1,45.0,45.0,UPI,Mumbai,3
+000759,1081,2025-02-01,Headphones,Electronics,2,85.0,170.0,Cash,Pune,4
+000760,1313,2025-02-01,Desk lamp,Electronics,3,45.0,135.0,UPI,Pune,1
+000761,1334,2025-02-01,Notebook,Stationery,4,4.5,18.0,UPI,Pune,2
+000762,1056,2025-02-01,Headphones,Electronics,3,85.0,255.0,UPI,Nagpur,5
+000763,1188,2025-02-01,Headphones,Electronics,1,85.0,85.0,Cash,Pune,3
+000764,1395,2025-02-01,Notebook,Stationery,2,4.5,9.0,Cash,Mumbai,3
+000765,1309,2025-02-01,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,3
+000766,1068,2025-02-01,Notebook,Stationery,5,4.5,22.5,UPI,Nagpur,2
+000767,1020,2025-02-01,Notebook,Stationery,2,4.5,9.0,Cash,Pune,5
+000768,1290,2025-02-02,Desk lamp,Electronics,5,45.0,225.0,Card,Pune,4
+000769,1230,2025-02-02,Notebook,Stationery,4,4.5,18.0,Cash,Nagpur,4
+000770,1480,2025-02-02,Notebook,Stationery,5,4.5,22.5,Card,Pune,2
+000771,1261,2025-02-02,Headphones,Electronics,5,85.0,425.0,Cash,Pune,4
+000772,1465,2025-02-02,Desk lamp,Electronics,4,45.0,180.0,Cash,Nagpur,5
+000773,1107,2025-02-02,Headphones,Electronics,2,85.0,170.0,UPI,Nagpur,4
+000774,1223,2025-02-02,Headphones,Electronics,4,85.0,340.0,Cash,Nagpur,3
+000775,1069,2025-02-02,Headphones,Electronics,2,85.0,170.0,UPI,Nagpur,2
+000776,1287,2025-02-02,Notebook,Stationery,2,4.5,9.0,Card,Pune,3
+000777,1094,2025-02-02,Desk lamp,Electronics,4,45.0,180.0,UPI,Pune,2
+000778,1246,2025-02-02,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,4
+000779,1172,2025-02-02,Headphones,Electronics,3,85.0,255.0,UPI,Pune,1
+000780,1092,2025-02-02,Headphones,Electronics,2,85.0,170.0,Card,Nagpur,1
+000781,1048,2025-02-02,Notebook,Stationery,3,4.5,13.5,Card,Pune,4
+000782,1256,2025-02-02,Desk lamp,Electronics,1,45.0,45.0,Cash,Mumbai,2
+000783,1473,2025-02-02,Desk lamp,Electronics,4,45.0,180.0,Cash,Nagpur,3
+000784,1099,2025-02-02,Notebook,Stationery,3,4.5,13.5,UPI,Nagpur,3
+000785,1202,2025-02-02,Notebook,Stationery,5,4.5,22.5,Cash,Pune,3
+000786,1112,2025-02-02,Desk lamp,Electronics,3,45.0,135.0,UPI,Mumbai,4
+000787,1404,2025-02-02,Headphones,Electronics,3,85.0,255.0,Card,Mumbai,2
+000788,1207,2025-02-02,Notebook,Stationery,1,4.5,4.5,Card,Nagpur,4
+000789,1487,2025-02-02,Desk lamp,Electronics,1,45.0,45.0,Card,Mumbai,2
+000790,1122,2025-02-02,Desk lamp,Electronics,2,45.0,90.0,Cash,Pune,2
+000791,1040,2025-02-02,Notebook,Stationery,2,4.5,9.0,Cash,Nagpur,3
+000792,1291,2025-02-03,Headphones,Electronics,2,85.0,170.0,Card,Nagpur,5
+000793,1325,2025-02-03,Headphones,Electronics,2,85.0,170.0,Cash,Mumbai,2
+000794,1495,2025-02-03,Notebook,Stationery,4,4.5,18.0,UPI,Pune,3
+000795,1435,2025-02-03,Desk lamp,Electronics,1,45.0,45.0,UPI,Mumbai,1
+000796,1442,2025-02-03,Headphones,Electronics,2,85.0,170.0,Card,Nagpur,1
+000797,1317,2025-02-03,Notebook,Stationery,1,4.5,4.5,Card,Nagpur,4
+000798,1179,2025-02-03,Desk lamp,Electronics,2,45.0,90.0,Cash,Mumbai,4
+000799,1214,2025-02-03,Notebook,Stationery,4,4.5,18.0,Cash,Pune,2
+000800,1066,2025-02-03,Desk lamp,Electronics,1,45.0,45.0,UPI,Mumbai,4
+000801,1215,2025-02-03,Desk lamp,Electronics,2,45.0,90.0,UPI,Nagpur,2
+000802,1182,2025-02-03,Notebook,Stationery,1,4.5,4.5,Cash,Nagpur,2
+000803,1017,2025-02-03,Headphones,Electronics,5,85.0,425.0,Card,Pune,3
+000804,1102,2025-02-03,Headphones,Electronics,4,85.0,340.0,UPI,Pune,2
+000805,1267,2025-02-03,Headphones,Electronics,2,85.0,170.0,Cash,Mumbai,5
+000806,1184,2025-02-03,Notebook,Stationery,1,4.5,4.5,Card,Pune,3
+000807,1496,2025-02-03,Desk lamp,Electronics,1,45.0,45.0,Cash,Nagpur,2
+000808,1239,2025-02-03,Notebook,Stationery,3,4.5,13.5,Cash,Pune,3
+000809,1479,2025-02-03,Headphones,Electronics,4,85.0,340.0,Cash,Mumbai,4
+000810,1330,2025-02-03,Desk lamp,Electronics,3,45.0,135.0,Card,Nagpur,2
+000811,1020,2025-02-03,Headphones,Electronics,5,85.0,425.0,Cash,Nagpur,5
+000812,1101,2025-02-03,Headphones,Electronics,2,85.0,170.0,Cash,Nagpur,3
+000813,1352,2025-02-03,Desk lamp,Electronics,2,45.0,90.0,UPI,Pune,4
+000814,1272,2025-02-03,Headphones,Electronics,3,85.0,255.0,UPI,Nagpur,5
+000815,1150,2025-02-03,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,3
+000816,1261,2025-02-04,Desk lamp,Electronics,5,45.0,225.0,Card,Pune,1
+000817,1451,2025-02-04,Desk lamp,Electronics,1,45.0,45.0,Card,Mumbai,4
+000818,1194,2025-02-04,Notebook,Stationery,3,4.5,13.5,UPI,Mumbai,1
+000819,1022,2025-02-04,Headphones,Electronics,3,85.0,255.0,Card,Mumbai,3
+000820,1155,2025-02-04,Desk lamp,Electronics,1,45.0,45.0,UPI,Pune,5
+000821,1467,2025-02-04,Notebook,Stationery,3,4.5,13.5,Card,Mumbai,3
+000822,1380,2025-02-04,Desk lamp,Electronics,3,45.0,135.0,Card,Mumbai,4
+000823,1418,2025-02-04,Notebook,Stationery,2,4.5,9.0,Card,Pune,3
+000824,1455,2025-02-04,Notebook,Stationery,1,4.5,4.5,Card,Nagpur,2
+000825,1058,2025-02-04,Desk lamp,Electronics,1,45.0,45.0,Card,Pune,2
+000826,1141,2025-02-04,Headphones,Electronics,1,85.0,85.0,Cash,Nagpur,3
+000827,1029,2025-02-04,Headphones,Electronics,3,85.0,255.0,Cash,Pune,1
+000828,1002,2025-02-04,Headphones,Electronics,1,85.0,85.0,Cash,Nagpur,3
+000829,1417,2025-02-04,Desk lamp,Electronics,5,45.0,225.0,Card,Mumbai,3
+000830,1468,2025-02-04,Desk lamp,Electronics,2,45.0,90.0,Card,Pune,5
+000831,1077,2025-02-04,Desk lamp,Electronics,4,45.0,180.0,UPI,Pune,1
+000832,1361,2025-02-04,Notebook,Stationery,4,4.5,18.0,Card,Nagpur,5
+000833,1267,2025-02-04,Desk lamp,Electronics,3,45.0,135.0,UPI,Nagpur,3
+000834,1034,2025-02-04,Headphones,Electronics,5,85.0,425.0,Card,Pune,4
+000835,1457,2025-02-04,Headphones,Electronics,1,85.0,85.0,UPI,Mumbai,3
+000836,1435,2025-02-04,Headphones,Electronics,2,85.0,170.0,Card,Mumbai,2
+000837,1283,2025-02-04,Desk lamp,Electronics,2,45.0,90.0,Cash,Pune,5
+000838,1353,2025-02-04,Desk lamp,Electronics,1,45.0,45.0,Cash,Mumbai,2
+000839,1198,2025-02-04,Headphones,Electronics,2,85.0,170.0,Card,Nagpur,1
+000840,1396,2025-02-05,Desk lamp,Electronics,2,45.0,90.0,UPI,Nagpur,4
+000841,1222,2025-02-05,Notebook,Stationery,4,4.5,18.0,UPI,Nagpur,4
+000842,1494,2025-02-05,Headphones,Electronics,2,85.0,170.0,UPI,Pune,5
+000843,1031,2025-02-05,Desk lamp,Electronics,5,45.0,225.0,Cash,Pune,3
+000844,1086,2025-02-05,Desk lamp,Electronics,4,45.0,180.0,Cash,Mumbai,1
+000845,1484,2025-02-05,Desk lamp,Electronics,5,45.0,225.0,Card,Pune,1
+000846,1144,2025-02-05,Desk lamp,Electronics,1,45.0,45.0,UPI,Mumbai,3
+000847,1155,2025-02-05,Desk lamp,Electronics,5,45.0,225.0,UPI,Pune,2
+000848,1395,2025-02-05,Headphones,Electronics,4,85.0,340.0,Cash,Pune,5
+000849,1094,2025-02-05,Notebook,Stationery,5,4.5,22.5,UPI,Pune,1
+000850,1256,2025-02-05,Headphones,Electronics,2,85.0,170.0,UPI,Pune,5
+000851,1143,2025-02-05,Headphones,Electronics,5,85.0,425.0,UPI,Nagpur,2
+000852,1098,2025-02-05,Headphones,Electronics,3,85.0,255.0,UPI,Pune,1
+000853,1482,2025-02-05,Desk lamp,Electronics,1,45.0,45.0,Card,Nagpur,2
+000854,1099,2025-02-05,Desk lamp,Electronics,3,45.0,135.0,Cash,Pune,1
+000855,1047,2025-02-05,Headphones,Electronics,1,85.0,85.0,UPI,Pune,3
+000856,1336,2025-02-05,Desk lamp,Electronics,5,45.0,225.0,Cash,Mumbai,2
+000857,1433,2025-02-05,Desk lamp,Electronics,2,45.0,90.0,UPI,Nagpur,3
+000858,1063,2025-02-05,Headphones,Electronics,2,85.0,170.0,UPI,Pune,3
+000859,1353,2025-02-05,Headphones,Electronics,3,85.0,255.0,UPI,Pune,1
+000860,1270,2025-02-05,Headphones,Electronics,3,85.0,255.0,Cash,Nagpur,1
+000861,1415,2025-02-05,Headphones,Electronics,1,85.0,85.0,Card,Mumbai,1
+000862,1063,2025-02-05,Desk lamp,Electronics,5,45.0,225.0,Cash,Mumbai,1
+000863,1487,2025-02-05,Headphones,Electronics,5,85.0,425.0,UPI,Nagpur,1
+000864,1309,2025-02-06,Headphones,Electronics,4,85.0,340.0,UPI,Nagpur,2
+000865,1421,2025-02-06,Headphones,Electronics,4,85.0,340.0,Cash,Mumbai,3
+000866,1180,2025-02-06,Headphones,Electronics,3,85.0,255.0,UPI,Mumbai,2
+000867,1471,2025-02-06,Headphones,Electronics,3,85.0,255.0,UPI,Pune,2
+000868,1313,2025-02-06,Notebook,Stationery,3,4.5,13.5,Card,Pune,3
+000869,1063,2025-02-06,Desk lamp,Electronics,1,45.0,45.0,Card,Mumbai,3
+000870,1461,2025-02-06,Notebook,Stationery,1,4.5,4.5,UPI,Pune,2
+000871,1397,2025-02-06,Desk lamp,Electronics,2,45.0,90.0,Card,Nagpur,2
+000872,1150,2025-02-06,Desk lamp,Electronics,3,45.0,135.0,Cash,Nagpur,3
+000873,1272,2025-02-06,Desk lamp,Electronics,1,45.0,45.0,Card,Pune,1
+000874,1194,2025-02-06,Headphones,Electronics,1,85.0,85.0,Card,Mumbai,3
+000875,1271,2025-02-06,Notebook,Stationery,5,4.5,22.5,UPI,Pune,5
+000876,1482,2025-02-06,Notebook,Stationery,2,4.5,9.0,Card,Mumbai,2
+000877,1449,2025-02-06,Headphones,Electronics,3,85.0,255.0,Cash,Pune,1
+000878,1107,2025-02-06,Notebook,Stationery,3,4.5,13.5,Card,Mumbai,4
+000879,1485,2025-02-06,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,1
+000880,1218,2025-02-06,Desk lamp,Electronics,4,45.0,180.0,UPI,Mumbai,1
+000881,1352,2025-02-06,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,1
+000882,1382,2025-02-06,Notebook,Stationery,5,4.5,22.5,Card,Pune,5
+000883,1241,2025-02-06,Desk lamp,Electronics,2,45.0,90.0,UPI,Nagpur,5
+000884,1228,2025-02-06,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,3
+000885,1228,2025-02-06,Headphones,Electronics,3,85.0,255.0,Cash,Nagpur,4
+000886,1431,2025-02-06,Desk lamp,Electronics,1,45.0,45.0,Card,Mumbai,4
+000887,1193,2025-02-06,Desk lamp,Electronics,4,45.0,180.0,Card,Nagpur,4
+000888,1139,2025-02-07,Desk lamp,Electronics,1,45.0,45.0,Cash,Mumbai,3
+000889,1180,2025-02-07,Desk lamp,Electronics,4,45.0,180.0,UPI,Nagpur,5
+000890,1097,2025-02-07,Desk lamp,Electronics,1,45.0,45.0,Cash,Pune,4
+000891,1195,2025-02-07,Headphones,Electronics,2,85.0,170.0,UPI,Pune,1
+000892,1057,2025-02-07,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,2
+000893,1044,2025-02-07,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,5
+000894,1361,2025-02-07,Headphones,Electronics,3,85.0,255.0,UPI,Nagpur,3
+000895,1038,2025-02-07,Notebook,Stationery,1,4.5,4.5,Cash,Pune,2
+000896,1284,2025-02-07,Notebook,Stationery,2,4.5,9.0,UPI,Nagpur,5
+000897,1389,2025-02-07,Desk lamp,Electronics,5,45.0,225.0,Card,Pune,4
+000898,1362,2025-02-07,Desk lamp,Electronics,4,45.0,180.0,Cash,Mumbai,3
+000899,1223,2025-02-07,Notebook,Stationery,1,4.5,4.5,Cash,Nagpur,3
+000900,1096,2025-02-07,Desk lamp,Electronics,2,45.0,90.0,Cash,Mumbai,1
+000901,1465,2025-02-07,Desk lamp,Electronics,2,45.0,90.0,Card,Nagpur,2
+000902,1417,2025-02-07,Desk lamp,Electronics,1,45.0,45.0,Card,Nagpur,3
+000903,1306,2025-02-07,Headphones,Electronics,5,85.0,425.0,UPI,Nagpur,5
+000904,1043,2025-02-07,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,2
+000905,1017,2025-02-07,Headphones,Electronics,1,85.0,85.0,Card,Mumbai,1
+000906,1157,2025-02-07,Notebook,Stationery,4,4.5,18.0,Cash,Pune,3
+000907,1078,2025-02-07,Desk lamp,Electronics,3,45.0,135.0,Card,Mumbai,5
+000908,1430,2025-02-07,Notebook,Stationery,1,4.5,4.5,Cash,Nagpur,3
+000909,1102,2025-02-07,Desk lamp,Electronics,3,45.0,135.0,UPI,Mumbai,2
+000910,1141,2025-02-07,Headphones,Electronics,1,85.0,85.0,Cash,Mumbai,4
+000911,1487,2025-02-07,Desk lamp,Electronics,2,45.0,90.0,UPI,Pune,4
+000912,1409,2025-02-08,Notebook,Stationery,5,4.5,22.5,UPI,Mumbai,2
+000913,1109,2025-02-08,Headphones,Electronics,4,85.0,340.0,Card,Pune,5
+000914,1191,2025-02-08,Notebook,Stationery,1,4.5,4.5,Card,Nagpur,3
+000915,1257,2025-02-08,Notebook,Stationery,5,4.5,22.5,Cash,Mumbai,1
+000916,1332,2025-02-08,Notebook,Stationery,3,4.5,13.5,Card,Pune,3
+000917,1468,2025-02-08,Headphones,Electronics,5,85.0,425.0,UPI,Pune,5
+000918,1435,2025-02-08,Desk lamp,Electronics,4,45.0,180.0,UPI,Nagpur,2
+000919,1488,2025-02-08,Notebook,Stationery,2,4.5,9.0,Card,Nagpur,3
+000920,1020,2025-02-08,Headphones,Electronics,3,85.0,255.0,Card,Nagpur,4
+000921,1118,2025-02-08,Notebook,Stationery,3,4.5,13.5,Card,Pune,4
+000922,1281,2025-02-08,Notebook,Stationery,4,4.5,18.0,UPI,Pune,5
+000923,1024,2025-02-08,Desk lamp,Electronics,2,45.0,90.0,Card,Pune,1
+000924,1177,2025-02-08,Desk lamp,Electronics,2,45.0,90.0,Card,Nagpur,3
+000925,1076,2025-02-08,Headphones,Electronics,2,85.0,170.0,Cash,Nagpur,3
+000926,1466,2025-02-08,Notebook,Stationery,2,4.5,9.0,Card,Nagpur,1
+000927,1031,2025-02-08,Desk lamp,Electronics,1,45.0,45.0,Cash,Pune,4
+000928,1074,2025-02-08,Notebook,Stationery,1,4.5,4.5,UPI,Pune,1
+000929,1097,2025-02-08,Notebook,Stationery,5,4.5,22.5,Cash,Nagpur,3
+000930,1074,2025-02-08,Notebook,Stationery,1,4.5,4.5,UPI,Nagpur,2
+000931,1284,2025-02-08,Headphones,Electronics,5,85.0,425.0,UPI,Nagpur,1
+000932,1182,2025-02-08,Desk lamp,Electronics,1,45.0,45.0,Cash,Pune,5
+000933,1456,2025-02-08,Notebook,Stationery,4,4.5,18.0,Card,Pune,2
+000934,1130,2025-02-08,Notebook,Stationery,2,4.5,9.0,Card,Pune,2
+000935,1268,2025-02-08,Headphones,Electronics,3,85.0,255.0,Card,Nagpur,5
+000936,1330,2025-02-09,Desk lamp,Electronics,2,45.0,90.0,Cash,Nagpur,5
+000937,1312,2025-02-09,Desk lamp,Electronics,3,45.0,135.0,UPI,Mumbai,1
+000938,1398,2025-02-09,Notebook,Stationery,3,4.5,13.5,UPI,Pune,2
+000939,1100,2025-02-09,Notebook,Stationery,3,4.5,13.5,UPI,Nagpur,4
+000940,1253,2025-02-09,Headphones,Electronics,2,85.0,170.0,Cash,Pune,4
+000941,1400,2025-02-09,Notebook,Stationery,3,4.5,13.5,UPI,Nagpur,5
+000942,1431,2025-02-09,Headphones,Electronics,5,85.0,425.0,Card,Nagpur,3
+000943,1308,2025-02-09,Notebook,Stationery,3,4.5,13.5,Card,Nagpur,1
+000944,1325,2025-02-09,Desk lamp,Electronics,2,45.0,90.0,UPI,Nagpur,5
+000945,1432,2025-02-09,Desk lamp,Electronics,1,45.0,45.0,Card,Mumbai,1
+000946,1312,2025-02-09,Headphones,Electronics,2,85.0,170.0,UPI,Mumbai,1
+000947,1474,2025-02-09,Desk lamp,Electronics,1,45.0,45.0,UPI,Pune,4
+000948,1063,2025-02-09,Headphones,Electronics,1,85.0,85.0,UPI,Nagpur,4
+000949,1173,2025-02-09,Desk lamp,Electronics,5,45.0,225.0,Cash,Nagpur,1
+000950,1056,2025-02-09,Desk lamp,Electronics,1,45.0,45.0,Card,Pune,1
+000951,1045,2025-02-09,Desk lamp,Electronics,3,45.0,135.0,Cash,Nagpur,3
+000952,1235,2025-02-09,Notebook,Stationery,5,4.5,22.5,Card,Pune,2
+000953,1112,2025-02-09,Notebook,Stationery,5,4.5,22.5,UPI,Mumbai,4
+000954,1203,2025-02-09,Headphones,Electronics,1,85.0,85.0,Card,Pune,3
+000955,1218,2025-02-09,Notebook,Stationery,1,4.5,4.5,Cash,Mumbai,3
+000956,1310,2025-02-09,Notebook,Stationery,2,4.5,9.0,Card,Mumbai,3
+000957,1472,2025-02-09,Notebook,Stationery,3,4.5,13.5,UPI,Mumbai,2
+000958,1424,2025-02-09,Headphones,Electronics,5,85.0,425.0,UPI,Nagpur,2
+000959,1189,2025-02-09,Notebook,Stationery,2,4.5,9.0,Cash,Nagpur,4
+000960,1162,2025-02-10,Desk lamp,Electronics,1,45.0,45.0,Card,Mumbai,3
+000961,1385,2025-02-10,Notebook,Stationery,2,4.5,9.0,Cash,Nagpur,3
+000962,1061,2025-02-10,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,3
+000963,1270,2025-02-10,Desk lamp,Electronics,1,45.0,45.0,UPI,Pune,2
+000964,1211,2025-02-10,Headphones,Electronics,2,85.0,170.0,Cash,Pune,5
+000965,1091,2025-02-10,Notebook,Stationery,1,4.5,4.5,Cash,Pune,3
+000966,1308,2025-02-10,Notebook,Stationery,1,4.5,4.5,Cash,Nagpur,4
+000967,1160,2025-02-10,Desk lamp,Electronics,5,45.0,225.0,Cash,Mumbai,5
+000968,1092,2025-02-10,Headphones,Electronics,1,85.0,85.0,UPI,Mumbai,5
+000969,1326,2025-02-10,Desk lamp,Electronics,2,45.0,90.0,Cash,Mumbai,4
+000970,1087,2025-02-10,Desk lamp,Electronics,5,45.0,225.0,UPI,Nagpur,4
+000971,1336,2025-02-10,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,3
+000972,1081,2025-02-10,Notebook,Stationery,1,4.5,4.5,UPI,Pune,4
+000973,1217,2025-02-10,Notebook,Stationery,3,4.5,13.5,Card,Pune,2
+000974,1403,2025-02-10,Desk lamp,Electronics,5,45.0,225.0,Cash,Mumbai,4
+000975,1114,2025-02-10,Desk lamp,Electronics,3,45.0,135.0,UPI,Mumbai,1
+000976,1383,2025-02-10,Desk lamp,Electronics,3,45.0,135.0,UPI,Nagpur,5
+000977,1360,2025-02-10,Notebook,Stationery,3,4.5,13.5,Cash,Mumbai,2
+000978,1451,2025-02-10,Notebook,Stationery,4,4.5,18.0,UPI,Nagpur,4
+000979,1084,2025-02-10,Notebook,Stationery,1,4.5,4.5,Card,Mumbai,1
+000960,1162,2025-02-10,Desk lamp,Electronics,1,45.0,45.0,Card,Mumbai,3
+000961,1385,2025-02-10,Notebook,Stationery,2,4.5,9.0,Cash,Nagpur,3
+000962,1061,2025-02-10,Headphones,Electronics,5,85.0,425.0,Card,Mumbai,3
+000963,1270,2025-02-10,Desk lamp,Electronics,1,45.0,45.0,UPI,Pune,2
+000964,1211,2025-02-10,Headphones,Electronics,2,85.0,170.0,Cash,Pune,5
+000965,1091,2025-02-10,Notebook,Stationery,1,4.5,4.5,Cash,Pune,3
+000966,1308,2025-02-10,Notebook,Stationery,1,4.5,4.5,Cash,Nagpur,4
+000967,1160,2025-02-10,Desk lamp,Electronics,5,45.0,225.0,Cash,Mumbai,5
+000968,1092,2025-02-10,Headphones,Electronics,1,85.0,85.0,UPI,Mumbai,5
+000969,1326,2025-02-10,Desk lamp,Electronics,2,45.0,90.0,Cash,Mumbai,4
+000970,1087,2025-02-10,Desk lamp,Electronics,5,45.0,225.0,UPI,Nagpur,4
+000971,1336,2025-02-10,Notebook,Stationery,4,4.5,18.0,Cash,Mumbai,3
+000972,1081,2025-02-10,Notebook,Stationery,1,4.5,4.5,UPI,Pune,4
+000973,1217,2025-02-10,Notebook,Stationery,3,4.5,13.5,Card,Pune,2
+000974,1403,2025-02-10,Desk lamp,Electronics,5,45.0,225.0,Cash,Mumbai,4
+000975,1114,2025-02-10,Desk lamp,Electronics,3,45.0,135.0,UPI,Mumbai,1
+000976,1383,2025-02-10,Desk lamp,Electronics,3,45.0,135.0,UPI,Nagpur,5
+000977,1360,2025-02-10,Notebook,Stationery,3,4.5,13.5,Cash,Mumbai,2
+000978,1451,2025-02-10,Notebook,Stationery,4,4.5,18.0,UPI,Nagpur,4
+000979,1084,2025-02-10,Notebook,Stationery,1,4.5,4.5,Card,Mumbai,1

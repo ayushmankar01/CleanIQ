@@ -1,0 +1,1057 @@
+{
+  "opacity stStatusWidget st-emotion-cache-19or5k2 e192nn06 StatusWidget-appear StatusWidget-appear-a": {
+    "min": 0,
+    "max": 0.9879795105870496,
+    "frames": 29
+  },
+  "animation-1wgitoe st-emotion-cache-1v1n8f3 ep7iif44": {
+    "min": 0,
+    "max": 0.9555773333332643,
+    "frames": 202
+  },
+  "animation-1wgitoe st-emotion-cache-fqr5vp ep7iif44": {
+    "min": 0,
+    "max": 0.3777666666665729,
+    "frames": 43
+  },
+  "iq-rise H1": {
+    "min": 0,
+    "max": 0.9894906249998274,
+    "frames": 21
+  },
+  "iq-rise P": {
+    "min": 0,
+    "max": 0.9688656249998272,
+    "frames": 26
+  },
+  "iq-float svg": {
+    "min": 0,
+    "max": 0.44442283333332416,
+    "frames": 162
+  },
+  "iq-rise SECTION": {
+    "min": 0,
+    "max": 0.9998031249998268,
+    "frames": 79
+  },
+  "iq-active st-emotion-cache-1oxrkxa ex50key2": {
+    "min": 0,
+    "max": 0.9896875000000027,
+    "frames": 177
+  },
+  "filter st-emotion-cache-1sjw3dd e1aouyeq2": {
+    "min": 0,
+    "max": 0.9969605884582757,
+    "frames": 173
+  },
+  "background-color st-emotion-cache-1sjw3dd e1aouyeq2": {
+    "min": 0,
+    "max": 0.9969605884582757,
+    "frames": 182
+  },
+  "opacity stElementContainer element-container st-emotion-cache-1om3cys e399r291": {
+    "min": 0,
+    "max": 0.1425847985063942,
+    "frames": 1706
+  },
+  "opacity stElementContainer element-container st-key-nav st-emotion-cache-v5j1pk e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 111
+  },
+  "opacity stElementContainer element-container st-emotion-cache-1cbsh8j e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 930
+  },
+  "opacity stElementContainer element-container st-emotion-cache-1gyhzu1 e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 124
+  },
+  "opacity stStatusWidget st-emotion-cache-19or5k2 e192nn06 StatusWidget-exit StatusWidget-exit-activ": {
+    "min": 0,
+    "max": 0.33754037000022785,
+    "frames": 2
+  },
+  "iq-rise st-emotion-cache-h8niup e78jmjr5": {
+    "min": 0,
+    "max": 0.9998899999997176,
+    "frames": 32
+  },
+  "metric Quality score99.16": [
+    "0.00",
+    "9.70",
+    "15.99",
+    "21.98",
+    "27.64",
+    "33.01",
+    "88.18",
+    "89.69",
+    "97.17",
+    "98.59",
+    "99.03",
+    "99.10",
+    "99.13",
+    "99.15",
+    "99.16"
+  ],
+  "metric Rows1,000": [
+    "0",
+    "97",
+    "161",
+    "221",
+    "278",
+    "333",
+    "889",
+    "904",
+    "980",
+    "994",
+    "999",
+    "1,000"
+  ],
+  "metric Columns11": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "10",
+    "11",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "metric Missing cells20": [
+    "0",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7",
+    "18",
+    "20"
+  ],
+  "metric Duplicates20": [
+    "0",
+    "2",
+    "3",
+    "4",
+    "6",
+    "7",
+    "18",
+    "20"
+  ],
+  "metric Outlier flags8": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "7",
+    "8"
+  ],
+  "metric Validation flags0": [
+    "0"
+  ],
+  "background-color st-emotion-cache-1oxrkxa ex50key2": {
+    "min": 0,
+    "max": 0.996943686952563,
+    "frames": 184
+  },
+  "border-left-color st-emotion-cache-1oxrkxa ex50key2": {
+    "min": 0,
+    "max": 0.9969408652607736,
+    "frames": 184
+  },
+  "iq-reveal points": {
+    "min": 0,
+    "max": 0.999911428571301,
+    "frames": 369
+  },
+  "iq-slice slice": {
+    "min": 0,
+    "max": 0.9999171428571328,
+    "frames": 168
+  },
+  "translate react-aria-SelectionIndicator": {
+    "min": 0,
+    "max": 0.9960797136290471,
+    "frames": 12
+  },
+  "opacity st-emotion-cache-2ea5rs e78jmjr3": {
+    "min": 0,
+    "max": 0,
+    "frames": 22
+  },
+  "opacity stElementContainer element-container stPrintFixedWidth st-emotion-cache-1cbsh8j e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 131
+  },
+  "wb-dial cd-gauge wb-gauge-change": {
+    "min": 0,
+    "max": 1,
+    "frames": 101
+  },
+  "wb-bar I": {
+    "min": 0,
+    "max": 1,
+    "frames": 404
+  },
+  "metric 99.2": [
+    "0.0",
+    "7.1",
+    "13.6",
+    "19.6",
+    "25.4",
+    "31.0",
+    "36.2",
+    "41.1",
+    "45.8",
+    "50.2",
+    "54.4",
+    "58.4",
+    "62.0",
+    "65.5",
+    "68.7",
+    "71.8",
+    "74.6",
+    "77.2",
+    "79.7",
+    "81.9",
+    "84.0",
+    "85.8",
+    "87.6",
+    "89.1",
+    "90.6",
+    "91.9",
+    "93.0",
+    "94.0",
+    "94.9",
+    "95.7",
+    "96.4",
+    "97.0",
+    "97.5",
+    "97.9",
+    "98.3",
+    "98.5",
+    "98.8",
+    "98.9",
+    "99.0",
+    "99.1",
+    "99.2"
+  ],
+  "metric 20": [
+    "0",
+    "1",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+  ],
+  "metric 8": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "metric 0": [
+    "0"
+  ],
+  "border-bottom-color stVerticalBlock st-key-issue_missing st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969116278763825,
+    "frames": 10
+  },
+  "border-left-color stVerticalBlock st-key-issue_missing st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969116278763825,
+    "frames": 10
+  },
+  "border-right-color stVerticalBlock st-key-issue_missing st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969116278763825,
+    "frames": 10
+  },
+  "border-top-color stVerticalBlock st-key-issue_missing st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969116278763825,
+    "frames": 10
+  },
+  "transform stVerticalBlock st-key-issue_missing st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9903511423888599,
+    "frames": 10
+  },
+  "opacity stElementContainer element-container st-key-inspect_Missing st-emotion-cache-v5j1pk e399r2": {
+    "min": 0,
+    "max": 0,
+    "frames": 10
+  },
+  "opacity stElementContainer element-container st-key-inspect_Duplicates st-emotion-cache-v5j1pk e39": {
+    "min": 0,
+    "max": 0,
+    "frames": 10
+  },
+  "opacity stElementContainer element-container st-key-inspect_Outliers st-emotion-cache-v5j1pk e399r": {
+    "min": 0,
+    "max": 0,
+    "frames": 10
+  },
+  "opacity stElementContainer element-container st-key-inspect_Validation st-emotion-cache-v5j1pk e39": {
+    "min": 0,
+    "max": 0,
+    "frames": 10
+  },
+  "border-bottom-color st-emotion-cache-4g3gw8 e1u8u9eb2": {
+    "min": 0,
+    "max": 0,
+    "frames": 196
+  },
+  "border-left-color st-emotion-cache-4g3gw8 e1u8u9eb2": {
+    "min": 0,
+    "max": 0,
+    "frames": 196
+  },
+  "border-right-color st-emotion-cache-4g3gw8 e1u8u9eb2": {
+    "min": 0,
+    "max": 0,
+    "frames": 196
+  },
+  "border-top-color st-emotion-cache-4g3gw8 e1u8u9eb2": {
+    "min": 0,
+    "max": 0,
+    "frames": 196
+  },
+  "opacity st-emotion-cache-zrf11x e1u8u9eb10": {
+    "min": 0,
+    "max": 0,
+    "frames": 11
+  },
+  "opacity stElementContainer element-container st-emotion-cache-v5j1pk e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 605
+  },
+  "opacity stElementContainer element-container stPrintGraphic st-emotion-cache-trl3yc e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 11
+  },
+  "opacity stElementContainer element-container stPrintGraphic st-emotion-cache-1beoy6y e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 11
+  },
+  "opacity stElementContainer element-container stPrintGraphic st-emotion-cache-1t0shke e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 115
+  },
+  "opacity stElementContainer element-container stPrintGraphic st-emotion-cache-nsy5wc e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 11
+  },
+  "opacity st-emotion-cache-1z03l7q e1u8u9eb10": {
+    "min": 0,
+    "max": 0,
+    "frames": 185
+  },
+  "iq-rise stAlertContainer st-emotion-cache-1wm2wi3 ep9twe70": {
+    "min": 0,
+    "max": 0.9998566666664448,
+    "frames": 38
+  },
+  "metric Original score99.16": [
+    "0.00",
+    "4.44",
+    "10.93",
+    "17.13",
+    "23.06",
+    "28.70",
+    "34.02",
+    "39.10",
+    "43.90",
+    "48.44",
+    "52.73",
+    "56.74",
+    "60.52",
+    "64.08",
+    "67.42",
+    "70.53",
+    "73.44",
+    "76.14",
+    "78.64",
+    "80.96",
+    "83.10",
+    "85.06",
+    "86.85",
+    "88.49",
+    "89.97",
+    "91.31",
+    "92.51",
+    "94.53",
+    "95.37",
+    "96.10",
+    "96.73",
+    "97.26",
+    "97.71",
+    "98.09",
+    "98.39",
+    "98.63",
+    "98.81",
+    "98.95",
+    "99.04",
+    "99.10",
+    "99.14",
+    "99.16"
+  ],
+  "metric Current score99.16": [
+    "0.00",
+    "4.40",
+    "10.90",
+    "17.09",
+    "23.02",
+    "28.66",
+    "33.99",
+    "39.07",
+    "43.87",
+    "48.42",
+    "52.70",
+    "56.72",
+    "60.50",
+    "64.06",
+    "67.40",
+    "70.51",
+    "73.42",
+    "76.13",
+    "78.62",
+    "80.94",
+    "83.08",
+    "85.05",
+    "86.84",
+    "88.48",
+    "89.96",
+    "91.31",
+    "92.50",
+    "94.53",
+    "95.36",
+    "96.10",
+    "96.72",
+    "97.26",
+    "97.71",
+    "98.09",
+    "98.39",
+    "98.63",
+    "98.81",
+    "98.95",
+    "99.04",
+    "99.10",
+    "99.14",
+    "99.16"
+  ],
+  "metric Point change0": [
+    "0"
+  ],
+  "metric Operations applied0": [
+    "0"
+  ],
+  "metric Rows removed0": [
+    "0"
+  ],
+  "metric Duplicates removed0": [
+    "0"
+  ],
+  "metric Missing cells remaining20": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+  ],
+  "metric Outlier change0": [
+    "0"
+  ],
+  "metric Validation flags remaining0": [
+    "0"
+  ],
+  "iq-rise wb-heading": {
+    "min": 0,
+    "max": 0.9999766666666687,
+    "frames": 327
+  },
+  "iq-rise stVerticalBlock st-key-proposal_R1_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.944376666666423,
+    "frames": 19
+  },
+  "iq-rise stVerticalBlock st-key-proposal_R3_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.944376666666423,
+    "frames": 19
+  },
+  "iq-rise stVerticalBlock st-key-proposal_R2_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.944376666666423,
+    "frames": 19
+  },
+  "metric Available3": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "metric High priority1": [
+    "0",
+    "1"
+  ],
+  "metric In plan0": [
+    "0"
+  ],
+  "metric Dismissed0": [
+    "0"
+  ],
+  "border-bottom-color stVerticalBlock st-key-proposal_R2_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969021653703167,
+    "frames": 10
+  },
+  "border-left-color stVerticalBlock st-key-proposal_R2_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969021653703167,
+    "frames": 10
+  },
+  "border-right-color stVerticalBlock st-key-proposal_R2_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969021653703167,
+    "frames": 10
+  },
+  "border-top-color stVerticalBlock st-key-proposal_R2_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969021653703167,
+    "frames": 10
+  },
+  "transform stVerticalBlock st-key-proposal_R2_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9903233517177447,
+    "frames": 10
+  },
+  "dismiss-feedback stVerticalBlock st-key-proposal_R2_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9995816502611199,
+    "frames": 13
+  },
+  "opacity stElementContainer element-container st-key-aR1 st-emotion-cache-1gyhzu1 e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 20
+  },
+  "opacity stElementContainer element-container st-key-dR1 st-emotion-cache-1gyhzu1 e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 20
+  },
+  "opacity stElementContainer element-container st-key-aR3 st-emotion-cache-1gyhzu1 e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 33
+  },
+  "opacity stElementContainer element-container st-key-dR3 st-emotion-cache-1gyhzu1 e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 33
+  },
+  "opacity stElementContainer element-container st-key-aR2 st-emotion-cache-1gyhzu1 e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 7
+  },
+  "opacity stElementContainer element-container st-key-dR2 st-emotion-cache-1gyhzu1 e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 7
+  },
+  "border-bottom-color stVerticalBlock st-key-proposal_R3_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969605884582757,
+    "frames": 33
+  },
+  "border-left-color stVerticalBlock st-key-proposal_R3_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969605884582757,
+    "frames": 33
+  },
+  "border-right-color stVerticalBlock st-key-proposal_R3_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969605884582757,
+    "frames": 33
+  },
+  "border-top-color stVerticalBlock st-key-proposal_R3_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969605884582757,
+    "frames": 33
+  },
+  "transform stVerticalBlock st-key-proposal_R3_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9904950569473203,
+    "frames": 33
+  },
+  "metric Available2": [
+    "3",
+    "2"
+  ],
+  "metric Dismissed1": [
+    "0",
+    "1"
+  ],
+  "iq-rise stToast st-emotion-cache-1kz6xz e12svh1x1": {
+    "min": 0,
+    "max": 0.9999366666667224,
+    "frames": 133
+  },
+  "border-bottom-color stVerticalBlock st-key-proposal_R1_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969605884582757,
+    "frames": 10
+  },
+  "border-left-color stVerticalBlock st-key-proposal_R1_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969605884582757,
+    "frames": 10
+  },
+  "border-right-color stVerticalBlock st-key-proposal_R1_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969605884582757,
+    "frames": 10
+  },
+  "border-top-color stVerticalBlock st-key-proposal_R1_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9969605884582757,
+    "frames": 10
+  },
+  "transform stVerticalBlock st-key-proposal_R1_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9904950569473203,
+    "frames": 10
+  },
+  "background-color st-emotion-cache-i9jsce e1aouyeq1": {
+    "min": 0,
+    "max": 0.9969624633726245,
+    "frames": 68
+  },
+  "border-bottom-color st-emotion-cache-i9jsce e1aouyeq1": {
+    "min": 0,
+    "max": 0.9969624633726245,
+    "frames": 68
+  },
+  "border-left-color st-emotion-cache-i9jsce e1aouyeq1": {
+    "min": 0,
+    "max": 0.9969624633726245,
+    "frames": 68
+  },
+  "border-right-color st-emotion-cache-i9jsce e1aouyeq1": {
+    "min": 0,
+    "max": 0.9969624633726245,
+    "frames": 68
+  },
+  "border-top-color st-emotion-cache-i9jsce e1aouyeq1": {
+    "min": 0,
+    "max": 0.9969624633726245,
+    "frames": 68
+  },
+  "filter st-emotion-cache-i9jsce e1aouyeq1": {
+    "min": 0,
+    "max": 0.9969624633726245,
+    "frames": 59
+  },
+  "activation-feedback stVerticalBlock st-key-proposal_R1_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9995623317060952,
+    "frames": 13
+  },
+  "metric Available1": [
+    "2",
+    "1"
+  ],
+  "metric High priority0": [
+    "1",
+    "0"
+  ],
+  "metric In plan1": [
+    "0",
+    "1"
+  ],
+  "activation-feedback stVerticalBlock st-key-proposal_R3_0 st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.9995755959863498,
+    "frames": 14
+  },
+  "metric Available0": [
+    "1",
+    "0"
+  ],
+  "metric In plan2": [
+    "1",
+    "2"
+  ],
+  "iq-active current": {
+    "min": 0,
+    "max": 0.9898093749999171,
+    "frames": 42
+  },
+  "animation-1qa61cu stTooltipContent st-emotion-cache-qobrb9 e6dgj8c3": {
+    "min": 0,
+    "max": 1,
+    "frames": 68
+  },
+  "opacity stElementContainer element-container st-key-plan-0-- st-emotion-cache-v5j1pk e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 147
+  },
+  "opacity stElementContainer element-container st-key-plan-1-- st-emotion-cache-v5j1pk e399r291": {
+    "min": 0,
+    "max": 0,
+    "frames": 92
+  },
+  "opacity stElementContainer element-container st-key-reset_original st-emotion-cache-v5j1pk e399r29": {
+    "min": 0,
+    "max": 0,
+    "frames": 80
+  },
+  "metric Affected records20": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+  ],
+  "metric Row change-20": [
+    "0",
+    "-1",
+    "-2",
+    "-3",
+    "-5",
+    "-6",
+    "-7",
+    "-8",
+    "-9",
+    "-10",
+    "-11",
+    "-12",
+    "-13",
+    "-14",
+    "-15",
+    "-16",
+    "-17",
+    "-18",
+    "-19",
+    "-20"
+  ],
+  "metric Column change0": [
+    "0"
+  ],
+  "metric Conversion failures0": [
+    "0"
+  ],
+  "background-color st-emotion-cache-dxpagd e1hn2pbo5": {
+    "min": 0,
+    "max": 0.9999999879989213,
+    "frames": 8
+  },
+  "border-bottom-color st-emotion-cache-dxpagd e1hn2pbo5": {
+    "min": 0,
+    "max": 0.9999999879989213,
+    "frames": 8
+  },
+  "border-left-color st-emotion-cache-dxpagd e1hn2pbo5": {
+    "min": 0,
+    "max": 0.9999999879989213,
+    "frames": 8
+  },
+  "border-right-color st-emotion-cache-dxpagd e1hn2pbo5": {
+    "min": 0,
+    "max": 0.9999999879989213,
+    "frames": 8
+  },
+  "border-top-color st-emotion-cache-dxpagd e1hn2pbo5": {
+    "min": 0,
+    "max": 0.9999999879989213,
+    "frames": 8
+  },
+  "opacity stElementContainer element-container st-key-ok-0-4352528321191967942 st-emotion-cache-v5j1": {
+    "min": 0,
+    "max": 0,
+    "frames": 17
+  },
+  "iq-rise motion-verified": {
+    "min": 0,
+    "max": 0.989471874999992,
+    "frames": 15
+  },
+  "metric Current score99.82": [
+    "99.16",
+    "99.17",
+    "99.21",
+    "99.26",
+    "99.30",
+    "99.33",
+    "99.41",
+    "99.47",
+    "99.55",
+    "99.58",
+    "99.62",
+    "99.66",
+    "99.68",
+    "99.69",
+    "99.71",
+    "99.72",
+    "99.73",
+    "99.74",
+    "99.75",
+    "99.76",
+    "99.77",
+    "99.78",
+    "99.79",
+    "99.80",
+    "99.81",
+    "99.82"
+  ],
+  "metric Point change0.66": [
+    "0.00",
+    "0.01",
+    "0.05",
+    "0.09",
+    "0.14",
+    "0.17",
+    "0.24",
+    "0.31",
+    "0.39",
+    "0.42",
+    "0.46",
+    "0.50",
+    "0.52",
+    "0.53",
+    "0.55",
+    "0.56",
+    "0.57",
+    "0.58",
+    "0.59",
+    "0.60",
+    "0.61",
+    "0.62",
+    "0.63",
+    "0.64",
+    "0.65",
+    "0.66"
+  ],
+  "metric Operations applied1": [
+    "0",
+    "1",
+    "0",
+    "1"
+  ],
+  "metric Rows removed20": [
+    "0",
+    "2",
+    "3",
+    "5",
+    "8",
+    "10",
+    "11",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+  ],
+  "metric Duplicates removed20": [
+    "0",
+    "2",
+    "3",
+    "5",
+    "8",
+    "10",
+    "11",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+  ],
+  "metric Rows980": [
+    "0",
+    "6",
+    "72",
+    "135",
+    "195",
+    "253",
+    "307",
+    "358",
+    "408",
+    "454",
+    "498",
+    "539",
+    "577",
+    "614",
+    "648",
+    "680",
+    "710",
+    "738",
+    "763",
+    "787",
+    "810",
+    "830",
+    "849",
+    "866",
+    "881",
+    "895",
+    "908",
+    "919",
+    "929",
+    "938",
+    "946",
+    "953",
+    "958",
+    "963",
+    "967",
+    "971",
+    "974",
+    "976",
+    "977",
+    "978",
+    "979",
+    "980"
+  ],
+  "metric Quality score99.82": [
+    "0.00",
+    "0.54",
+    "7.30",
+    "13.75",
+    "19.85",
+    "25.70",
+    "31.25",
+    "36.48",
+    "41.50",
+    "46.17",
+    "50.66",
+    "54.84",
+    "58.78",
+    "62.52",
+    "65.99",
+    "69.25",
+    "72.28",
+    "75.14",
+    "77.75",
+    "80.19",
+    "82.45",
+    "84.52",
+    "86.42",
+    "88.16",
+    "89.74",
+    "91.16",
+    "92.45",
+    "93.61",
+    "94.63",
+    "95.54",
+    "96.34",
+    "97.02",
+    "97.62",
+    "98.12",
+    "98.54",
+    "98.88",
+    "99.16",
+    "99.37",
+    "99.54",
+    "99.65",
+    "99.73",
+    "99.78",
+    "99.81",
+    "99.82"
+  ],
+  "iq-rise motion-ready": {
+    "min": 0,
+    "max": 0.9444233333333804,
+    "frames": 19
+  },
+  "translate stVerticalBlock st-key-delivery_excel st-emotion-cache-rbnuyt e399r293": {
+    "min": 0,
+    "max": 0.990337251679344,
+    "frames": 16
+  },
+  "iq-turn motion-activity": {
+    "min": 0,
+    "max": 0.16662111111108638,
+    "frames": 11
+  },
+  "iq-rise stAlertContainer st-emotion-cache-1k595mu ep9twe70": {
+    "min": 0,
+    "max": 0.9999966666666656,
+    "frames": 19
+  }
+}

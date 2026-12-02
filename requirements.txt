@@ -1,0 +1,10 @@
+# CleanIQ V2 direct dependencies (Python 3.12 and 3.13)
+streamlit==1.67.0
+pandas==2.2.3
+numpy==2.3.5
+plotly==6.9.0
+openpyxl==3.1.5
+google-genai==2.34.0
+pydantic==2.13.4
+python-dotenv==1.2.2
+pytest==9.2.0
