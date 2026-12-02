@@ -1,37 +1,43 @@
 # CleanIQ — AI Data Cleaning Assistant
 
-![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-355070) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-8B5CF6)
+!\[Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-355070) !\[Streamlit](https://img.shields.io/badge/UI-Streamlit-8B5CF6)  \[!\[Live Demo](https://img.shields.io/badge/Live\_Demo-Launch\_CleanIQ-8B5CF6?style=for-the-badge\&logo=streamlit\&logoColor=white)](https://cleaniq-studio.streamlit.app)
 
 **Messy Data. Smarter Cleaning.** Inspect a CSV or Excel worksheet, decide which changes make sense, and export the result with an audit trail. Analysts can review repeated sales orders, inconsistent labels and missing fields before those issues reach a dashboard.
 
-![Gemini](https://img.shields.io/badge/AI-Google%20Gemini-4285F4) ![Tests](https://img.shields.io/badge/Tests-82%20passed-238636) ![License](https://img.shields.io/badge/License-MIT-555555)
+!\[Gemini](https://img.shields.io/badge/AI-Google%20Gemini-4285F4) !\[Tests](https://img.shields.io/badge/Tests-82%20passed-238636) !\[License](https://img.shields.io/badge/License-MIT-555555)
+
+\*\*Live Application:\*\* \[Try CleanIQ Studio](https://cleaniq-studio.streamlit.app)
+
+
+
+No installation required. Load the built-in sample dataset or upload your own CSV or Excel file to explore CleanIQ.
 
 ## Project overview
 
 CleanIQ is a human-in-the-loop data preparation workspace for analysts. It combines deterministic Python transformations with optional AI-assisted prioritization, helping users review data quality issues before reporting or dashboard development.
 
-| Cleaning operations | Automated tests passed | Outlier methods | Application views |
-| ---: | ---: | ---: | ---: |
-| 26 | 82 | 3 | 8 |
+|Cleaning operations|Automated tests passed|Outlier methods|Application views|
+|-:|-:|-:|-:|
+|26|82|3|8|
 
 ## Key features
 
-- CSV and Excel ingestion, interactive profiling and explainable quality scoring.
-- Semantic type inference, configurable numeric conversion and business validation rules.
-- Global and grouped IQR, Z-score and modified Z-score outlier inspection.
-- Optional Gemini recommendations with explicit sharing consent and structured response validation.
-- Reviewable cleaning plans, before/after previews, undo, reset and audit history.
-- CSV, Excel, audit history and self-contained HTML report exports.
-- Animated metrics, quality gauge and progress bars, chart entrances and workflow feedback, with reduced-motion support.
+* CSV and Excel ingestion, interactive profiling and explainable quality scoring.
+* Semantic type inference, configurable numeric conversion and business validation rules.
+* Global and grouped IQR, Z-score and modified Z-score outlier inspection.
+* Optional Gemini recommendations with explicit sharing consent and structured response validation.
+* Reviewable cleaning plans, before/after previews, undo, reset and audit history.
+* CSV, Excel, audit history and self-contained HTML report exports.
+* Animated metrics, quality gauge and progress bars, chart entrances and workflow feedback, with reduced-motion support.
 
 ## Technology stack
 
-| Technology | Purpose |
-| --- | --- |
-| Python, Pandas, NumPy | Data processing and statistical analysis |
-| Streamlit, Plotly | Interactive workspace and visualizations |
-| Google Gemini API, Pydantic | Optional AI prioritization and response validation |
-| pytest | Automated regression testing |
+|Technology|Purpose|
+|-|-|
+|Python, Pandas, NumPy|Data processing and statistical analysis|
+|Streamlit, Plotly|Interactive workspace and visualizations|
+|Google Gemini API, Pydantic|Optional AI prioritization and response validation|
+|pytest|Automated regression testing|
 
 ## Contents
 
@@ -39,11 +45,11 @@ CleanIQ is a human-in-the-loop data preparation workspace for analysts. It combi
 
 ## Application screenshots
 
-![CleanIQ dataset overview](docs/screenshots/overview.png)
+!\[CleanIQ dataset overview](docs/screenshots/overview.png)
 
-![CleanIQ AI recommendations](docs/screenshots/recommendations.png)
+!\[CleanIQ AI recommendations](docs/screenshots/recommendations.png)
 
-![CleanIQ cleaning workspace](docs/screenshots/cleaning.png)
+!\[CleanIQ cleaning workspace](docs/screenshots/cleaning.png)
 
 [Watch the application walkthrough (WebM)](docs/motion/walkthrough.webm) · [Motion verification report](docs/motion/verification.md)
 
@@ -53,8 +59,8 @@ Download or clone the repository and open PowerShell in the folder containing ap
 
 ```powershell
 py -3.13 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m streamlit run app.py
+.\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt
+.\\.venv\\Scripts\\python.exe -m streamlit run app.py
 ```
 
 On macOS/Linux, use `python3 -m venv .venv`, then `.venv/bin/python` for the install and launch commands. In an activated environment the launch command is `streamlit run app.py`.
@@ -63,37 +69,37 @@ On macOS/Linux, use `python3 -m venv .venv`, then `.venv/bin/python` for the ins
 
 Choose **Load sample dataset**. Check the duplicate count, open AI Recommendations and add the duplicate recommendation to the plan. Preview the affected rows in Data Cleaning. After confirming, compare the two datasets and download a cleaned workbook. Undo restores the last operation. Reset restores the imported baseline. Loading another dataset replaces session history.
 
-The fixed-seed sample has 980 distinct synthetic orders and 20 appended duplicates. Twenty cities are missing, 20 have padded lowercase labels, ten categories have a spelling variation, ten payment methods are “unknown”, ten quantities contain “pending”, and ten dates use a second format. Four studio monitor purchases are intentionally expensive. Regenerate with `python scripts/generate_sample_data.py`.
+The fixed-seed sample has 980 distinct synthetic orders and 20 appended duplicates. Twenty cities are missing, 20 have padded lowercase labels, ten categories have a spelling variation, ten payment methods are “unknown”, ten quantities contain “pending”, and ten dates use a second format. Four studio monitor purchases are intentionally expensive. Regenerate with `python scripts/generate\_sample\_data.py`.
 
 ## Workflow and architecture
 
 ```mermaid
 flowchart TD
-    U["CSV, Excel or sample"] --> P["Pandas profile"]
-    P --> R["Evidence-based candidates"]
-    R --> G["Optional Gemini review"]
-    G --> V["Pydantic validation"]
-    V --> H["User-reviewed plan"]
+    U\["CSV, Excel or sample"] --> P\["Pandas profile"]
+    P --> R\["Evidence-based candidates"]
+    R --> G\["Optional Gemini review"]
+    G --> V\["Pydantic validation"]
+    V --> H\["User-reviewed plan"]
     R --> H
-    H --> C["Python transformations"]
-    C --> E["Comparison and exports"]
+    H --> C\["Python transformations"]
+    C --> E\["Comparison and exports"]
 ```
 
-| File or directory | Responsibility |
-| --- | --- |
-| app.py | Eight Streamlit views, session history, previews, atomic batch application |
-| core/data.py | Delimiter detection, worksheet import, profiling and scoring |
-| core/semantics.py and core/validation.py | Semantic inference, configurable numeric parsing, grouped statistics and validation |
-| core/workspace.py | Session assessment and attributable outlier changes |
-| core/report.py and views/inspect.py | Self-contained HTML report and interactive inspection dashboard |
-| core/clean.py | 26 deterministic cleaning operations |
-| core/advice.py | Local candidates, aliased aggregate payload, structured model response validation |
-| core/export.py | Excel and CSV serialization |
-| data/ and scripts/ | Demonstration CSV and reproducible generator |
-| tests/ | Pytest and Streamlit interaction tests |
-| docs/ | Testing, development log, demo script, recruiter and resume material |
-| .streamlit/ and .env.example | Theme, upload cap and optional configuration |
-| requirements.txt and LICENSE | Dependencies and MIT terms |
+|File or directory|Responsibility|
+|-|-|
+|app.py|Eight Streamlit views, session history, previews, atomic batch application|
+|core/data.py|Delimiter detection, worksheet import, profiling and scoring|
+|core/semantics.py and core/validation.py|Semantic inference, configurable numeric parsing, grouped statistics and validation|
+|core/workspace.py|Session assessment and attributable outlier changes|
+|core/report.py and views/inspect.py|Self-contained HTML report and interactive inspection dashboard|
+|core/clean.py|26 deterministic cleaning operations|
+|core/advice.py|Local candidates, aliased aggregate payload, structured model response validation|
+|core/export.py|Excel and CSV serialization|
+|data/ and scripts/|Demonstration CSV and reproducible generator|
+|tests/|Pytest and Streamlit interaction tests|
+|docs/|Testing, development log, demo script, recruiter and resume material|
+|.streamlit/ and .env.example|Theme, upload cap and optional configuration|
+|requirements.txt and LICENSE|Dependencies and MIT terms|
 
 ## What the dashboard measures
 
@@ -103,29 +109,29 @@ Pandas and NumPy calculate statistics. Plotly displays missing counts, type dist
 
 Each assessed dimension earns 100 × (1 − failed observations / eligible observations). The overall score is the weighted mean. Unavailable checks carry zero effective weight. Coverage is the sum of available base weights; the UI shows the denominator and effective weight for each dimension.
 
-| Dimension | Base weight | Evidence |
-| --- | ---: | --- |
-| Completeness | 40 | Nonblank, nonmissing cells / all cells |
-| Uniqueness | 30 | Rows after first occurrences / all rows |
-| Consistency | 15 | Populated text-like fields with clean surrounding whitespace and, for inferred categories, canonical capitalization within a case-insensitive label. The most frequent spelling wins, with lexical tie breaking. Each cell contributes once. |
-| Validity | 10 | Distinct cells passing applicable validation checks. Missing values are excluded. Required failures are reported under completeness. Unparseable numeric values are excluded from numeric business checks. |
-| Type conformity | 5 | Parsable populated values in inferred currency or numeric-candidate text columns. Native numeric storage does not provide an independent text parsing check. |
+|Dimension|Base weight|Evidence|
+|-|-:|-|
+|Completeness|40|Nonblank, nonmissing cells / all cells|
+|Uniqueness|30|Rows after first occurrences / all rows|
+|Consistency|15|Populated text-like fields with clean surrounding whitespace and, for inferred categories, canonical capitalization within a case-insensitive label. The most frequent spelling wins, with lexical tie breaking. Each cell contributes once.|
+|Validity|10|Distinct cells passing applicable validation checks. Missing values are excluded. Required failures are reported under completeness. Unparseable numeric values are excluded from numeric business checks.|
+|Type conformity|5|Parsable populated values in inferred currency or numeric-candidate text columns. Native numeric storage does not provide an independent text parsing check.|
 
 Statistical outliers are separate diagnostics. The comparison tab shows each dimension's weighted contribution to the score change. A higher overall score can accompany additional missing cells. Confirmed checks apply to both frames wherever the selected column still exists.
 
 ### Retail regression walkthrough
 
-Upload **data/regression_retail.csv**. This separate fixed-seed fixture contains 515 rows, 15 appended duplicates, 40 missing values, ten malformed email addresses, five negative quantities and five negative prices. The five extreme price records have IDs R0000 through R0004. Check their presence in the global IQR results before converting anything. The generator is scripts/generate_regression_retail.py.
+Upload **data/regression\_retail.csv**. This separate fixed-seed fixture contains 515 rows, 15 appended duplicates, 40 missing values, ten malformed email addresses, five negative quantities and five negative prices. The five extreme price records have IDs R0000 through R0004. Check their presence in the global IQR results before converting anything. The generator is scripts/generate\_regression\_retail.py.
 
-- **Inference.** The default dominant-pattern threshold is 80%. Change it in Profile → Detection settings. Name hints, protected IDs, leading zeros and native storage also contribute. Field semantics are suggestions.
-- **Numeric conversion.** Plain format handles signed decimal-point numbers. US grouping and European decimal-comma formats require selection. English zero through twenty and leading currency symbols are opt-in. Missing-marker approval and the final preview give separate control over information loss. Conversion uses floating-point values; retain sensitive or high-precision identifiers as text.
-- **Outliers.** Global KPI defaults are IQR 1.5 and four valid observations. The inspector supports grouping, population Z-scores and modified Z-scores. A zero IQR collapses bounds to the quartile; exact constants stay unflagged. A zero standard deviation or MAD leaves the corresponding check unassessed. Group settings are exploratory. The report explicitly labels its global baseline.
-- **Validation.** Email syntax is assessed automatically for email fields. Confirm required, phone-length, identifier uniqueness, date, numeric range, non-negative or allowed-category rules in Validation. A syntactically valid address may still be unreachable. Date checks require user judgment about day-first interpretation.
-- **Outcomes.** Inspect per-record explanations and unchanged row indices. In comparison, newly flagged surviving records are attributed to newly available measurements, edited values, or changed thresholds. Renamed fields cannot be matched automatically. Export reports contain aggregated findings and a redacted audit table; detailed history exports include user-entered parameters.
+* **Inference.** The default dominant-pattern threshold is 80%. Change it in Profile → Detection settings. Name hints, protected IDs, leading zeros and native storage also contribute. Field semantics are suggestions.
+* **Numeric conversion.** Plain format handles signed decimal-point numbers. US grouping and European decimal-comma formats require selection. English zero through twenty and leading currency symbols are opt-in. Missing-marker approval and the final preview give separate control over information loss. Conversion uses floating-point values; retain sensitive or high-precision identifiers as text.
+* **Outliers.** Global KPI defaults are IQR 1.5 and four valid observations. The inspector supports grouping, population Z-scores and modified Z-scores. A zero IQR collapses bounds to the quartile; exact constants stay unflagged. A zero standard deviation or MAD leaves the corresponding check unassessed. Group settings are exploratory. The report explicitly labels its global baseline.
+* **Validation.** Email syntax is assessed automatically for email fields. Confirm required, phone-length, identifier uniqueness, date, numeric range, non-negative or allowed-category rules in Validation. A syntactically valid address may still be unreachable. Date checks require user judgment about day-first interpretation.
+* **Outcomes.** Inspect per-record explanations and unchanged row indices. In comparison, newly flagged surviving records are attributed to newly available measurements, edited values, or changed thresholds. Renamed fields cannot be matched automatically. Export reports contain aggregated findings and a redacted audit table; detailed history exports include user-entered parameters.
 
 ## Optional Gemini configuration
 
-Create an API key in [Google AI Studio](https://aistudio.google.com/apikey). Copy .env.example to .env and set GEMINI_API_KEY and GEMINI_MODEL to your key and an available text model that supports structured output. Check the [model catalog](https://ai.google.dev/gemini-api/docs/models) for account availability. Leave both blank to use local recommendations.
+Create an API key in [Google AI Studio](https://aistudio.google.com/apikey). Copy .env.example to .env and set GEMINI\_API\_KEY and GEMINI\_MODEL to your key and an available text model that supports structured output. Check the [model catalog](https://ai.google.dev/gemini-api/docs/models) for account availability. Leave both blank to use local recommendations.
 
 Open AI Recommendations, inspect the exact payload, approve sharing, then generate. Column aliases, counts, types, local candidates and any optional context go to Google. Avoid personal information in the context. The model selects and prioritizes evidence-backed actions. Validation rejects unknown fields, fabricated counts, changed explanations and unsupported parameters. Python supplies the measured facts and risk explanations. Exports include a deterministic summary. You can also let Gemini order verified findings by importance after reviewing the exact aggregate facts. See [structured outputs](https://ai.google.dev/gemini-api/docs/structured-output).
 
@@ -140,7 +146,7 @@ Trim previews display visible markers for spaces, tabs, carriage returns and new
 The full regression suite passed on Windows: **82 passed in 8.06 seconds**, after the motion upgrade and upload-limit change.
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest -v
+.\\.venv\\Scripts\\python.exe -m pytest -v
 ```
 
 Coverage includes semantic inference, numeric parsing, cleaning operations, outlier methods, validation, scoring, session history, recommendation safety, SDK request handling and summary ordering. Live Gemini recommendations were manually verified on Windows in the final release; summary generation was verified in an earlier version.
@@ -155,13 +161,13 @@ On a synthetic 515-row retail dataset, a reviewed plan removed 15 duplicate rows
 
 CleanIQ was developed with AI assistance and refined through manual testing and regression checks. The following issues were identified and corrected during development:
 
-| Issue | Resolution |
-| --- | --- |
-| Gemini rejected the generated structured schema | Used the SDK JSON schema configuration with the Pydantic-generated schema |
-| Undefined percentages produced nonstandard JSON NaN values | Converted nonfinite outlier percentages to null and enabled strict JSON serialization |
-| Imputation suggestions included email and ambiguous numeric text | Restricted automatic imputation candidates using semantic and protected-field checks; added two regression tests |
-| Whitespace changes were difficult to see | Added visible markers to Trim previews |
-| Sidebar connectivity remained unverified after a successful request | Tracked the latest request outcome |
+|Issue|Resolution|
+|-|-|
+|Gemini rejected the generated structured schema|Used the SDK JSON schema configuration with the Pydantic-generated schema|
+|Undefined percentages produced nonstandard JSON NaN values|Converted nonfinite outlier percentages to null and enabled strict JSON serialization|
+|Imputation suggestions included email and ambiguous numeric text|Restricted automatic imputation candidates using semantic and protected-field checks; added two regression tests|
+|Whitespace changes were difficult to see|Added visible markers to Trim previews|
+|Sidebar connectivity remained unverified after a successful request|Tracked the latest request outcome|
 
 The AI does not directly execute transformations. Python supplies measured evidence and performs the selected operations after user confirmation.
 
@@ -182,10 +188,11 @@ See [testing notes](docs/testing.md), [development log](docs/development-log.md)
 
 ## Future enhancements
 
-- Disk-backed processing for datasets larger than memory.
-- Broader semantic inference and configurable recommendation safeguards.
-- Production performance benchmarking and independent security review.
+* Disk-backed processing for datasets larger than memory.
+* Broader semantic inference and configurable recommendation safeguards.
+* Production performance benchmarking and independent security review.
 
 ## License
 
 Released under the [MIT License](LICENSE).
+
